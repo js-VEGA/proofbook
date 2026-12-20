@@ -1,0 +1,33 @@
+---
+import type { CollectionEntry } from 'astro:content';
+import { evidenceOf } from '../lib/evidence';
+
+interface Props {
+  project: CollectionEntry<'projects'>['data'];
+  links?: boolean; // 카드 안에서는 false (카드 전체가 이미 링크라 <a> 안에 <a>를 못 넣는다)
+}
+const { project, links = false } = Astro.props;
+const items = evidenceOf(project);
+---
+
+<ul class="cites" aria-label="증거">
+  {
+    items.map((it) => (
+      <li class="cite" data-on={it.on ? 'yes' : 'no'}>
+        {links && it.on && it.href ? (
+          <a href={it.href}>
+            <sup aria-hidden="true">{it.n}</sup>
+            {it.label}
+            <span class="sr"> 있음</span>
+          </a>
+        ) : (
+          <span>
+            <sup aria-hidden="true">{it.n}</sup>
+            {it.label}
+            <span class="sr">{it.on ? ' 있음' : ' 없음'}</span>
+          </span>
+        )}
+      </li>
+    ))
+  }
+</ul>

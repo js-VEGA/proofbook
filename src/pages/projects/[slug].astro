@@ -1,0 +1,193 @@
+---
+import { getCollection, getEntry, getEntries } from 'astro:content';
+import { Image } from 'astro:assets';
+import type { CollectionEntry } from 'astro:content';
+import Base from '../../layouts/Base.astro';
+import EvidenceBadges from '../../components/EvidenceBadges.astro';
+import { KIND, STATUS } from '../../lib/labels';
+import { period } from '../../lib/format';
+import { splitSections } from '../../lib/sections';
+
+// getStaticPaths : 정적 사이트에서 "어떤 URL들을 만들지"를 빌드 때 미리 알려주는 함수. 프로젝트 1개 = 페이지 1개.
+export async function getStaticPaths() {
+  const projects = await getCollection('projects');
+  return projects.map((project) => ({ params: { slug: project.id }, props: { project } }));
+}
+
+interface Props {
+  project: CollectionEntry<'projects'>;
+}
+const { project } = Astro.props;
+const p = project.data;
+const isPublic = p.visibility === 'public';
+
+// getEntries / getEntry : reference()로 걸어 둔 id를 실제 항목으로 바꿔 준다. C++로 치면 id로 테이블을 조회해 포인터를 얻는 것.
+const papers = await getEntries(p.papers);
+const notes = (await getEntries(p.notes)).filter((n) => !n.data.draft);
+const parent = p.extends ? await getEntry(p.extends) : undefined;
+const children = (await getCollection('projects')).filter((c) => c.data.extends?.id === project.id);
+const hasLinks = papers.length + notes.length + children.length + (parent ? 1 : 0) > 0;
+
+// 마크다운 본문은 "## 계기 / 방법 / 배운 점 / 한계" 순서로 쓴다. 제목을 왼쪽 방주로 빼기 위해 ##마다 쪼갠다.
+const sections = splitSections(project.rendered?.html);
+---
+
+<Base title={p.title} description={p.summary}>
+  <article class="doc">
+    <!-- 블록 1. 헤더 -->
+    <a class="back" href="/projects/">← 프로젝트 목록</a>
+    <header class="doc-head">
+      <dl class="meta">
+        <div><dt>유형</dt><dd><span class="tag">{KIND[p.kind]}</span></dd></div>
+        <div><dt>상태</dt><dd><span class="tag" data-status={p.status}>{STATUS[p.status]}</span></dd></div>
+        <div><dt>기간</dt><dd class="period">{period(p.start, p.end, p.status)}</dd></div>
+        {p.week && <div><dt>주차</dt><dd class="period">{p.week}</dd></div>}
+        {p.award && <div><dt>수상</dt><dd>{p.award}</dd></div>}
+        {!isPublic && <div><dt>공개</dt><dd>비공개 프로젝트</dd></div>}
+      </dl>
+      <div class="main">
+        <h1>{p.title}</h1>
+        <p class="sum">{p.summary}</p>
+        <EvidenceBadges project={p} links />
+        {
+          (p.demo || (isPublic && p.repo)) && (
+            <ul class="links">
+              {isPublic && p.repo && (
+                <li>
+                  <a href={`https://github.com/${p.repo}`}>레포 {p.repo}</a>
+                </li>
+              )}
+              {p.demo && (
+                <li>
+                  <a href={p.demo}>데모 열기</a>
+                </li>
+              )}
+            </ul>
+          )
+        }
+      </div>
+    </header>
+
+    <!-- 블록 2. 결과 -->
+    <section class="sec" id="results">
+      <h2 class="lbl">결과</h2>
+      <div class="body">
+        {
+          p.headline ? (
+            <p class="claim big">
+              <span class="mark">{p.headline}</span>
+              <sup>3</sup>
+            </p>
+          ) : (
+            <p class="is-todo">아직 결과가 없습니다. 실험이 끝나면 한 줄 요약과 결과표가 여기에 들어갑니다.</p>
+          )
+        }
+        {
+          p.results.length > 0 && (
+            <div class="table-wrap" role="region" aria-label="결과표" tabindex="0">
+              <table class="results">
+                <thead>
+                  <tr>
+                    <th scope="col">지표</th>
+                    <th scope="col">값</th>
+                    <th scope="col">비교</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  {p.results.map((r) => (
+                    <tr>
+                      <td>
+                        {r.metric}
+                        {r.note && <div class="is-todo">{r.note}</div>}
+                      </td>
+                      <td class="num">{r.value}</td>
+                      <td class="base">{r.baseline ?? '–'}</td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+          )
+        }
+        {p.cover && <Image class="cover" src={p.cover} alt={`${p.title} 대표 그림`} widths={[480, 960]} sizes="(min-width: 56rem) 42rem, 100vw" />}
+      </div>
+    </section>
+
+    <!-- 블록 3~5. 계기 · 방법 · 배운 점/한계 (마크다운 본문, ## 단위) -->
+    {
+      sections.map((s) => (
+        <section class="sec" id={s.id}>
+          {s.label && <h2 class="lbl">{s.label}</h2>}
+          <div class="body prose" set:html={s.html} />
+        </section>
+      ))
+    }
+
+    <!-- 블록 6. 재현 -->
+    <section class="sec" id="reproduce">
+      <h2 class="lbl">재현</h2>
+      <div class="body">
+        {
+          isPublic && p.reproduce ? (
+            <>
+              <pre class="cmd"><code>{p.reproduce}</code></pre>
+              {p.compute && <p class="kv">환경: {p.compute}</p>}
+            </>
+          ) : (
+            <p class="is-todo">{isPublic ? '아직 재현 명령이 없습니다.' : '비공개 프로젝트라 재현 명령을 공개하지 않습니다.'}</p>
+          )
+        }
+      </div>
+    </section>
+
+    <!-- 블록 7. 연결 -->
+    <section class="sec" id="connections">
+      <h2 class="lbl">연결</h2>
+      <div class="body">
+        {
+          hasLinks ? (
+            <ul class="links-block">
+              {papers.map((n) => (
+                <li>
+                  <span class="kind">기반 논문</span>
+                  <span>
+                    <a href={n.data.url}>{n.data.title}</a> ({n.data.venue})
+                  </span>
+                </li>
+              ))}
+              {/* 노트 페이지(/notes)는 M4에서 생긴다. 그때까지는 링크 없이 제목만 보여 404를 막는다. */}
+              {notes.map((n) => (
+                <li>
+                  <span class="kind">관련 노트</span>
+                  <span>{n.data.title}</span>
+                </li>
+              ))}
+              {parent && (
+                <li>
+                  <span class="kind">이어받음</span>
+                  <a href={`/projects/${parent.id}/`}>{parent.data.title}</a>
+                </li>
+              )}
+              {children.map((c) => (
+                <li>
+                  <span class="kind">이어지는 프로젝트</span>
+                  <a href={`/projects/${c.id}/`}>{c.data.title}</a>
+                </li>
+              ))}
+            </ul>
+          ) : (
+            <p class="is-todo">연결된 논문, 노트, 프로젝트가 없습니다.</p>
+          )
+        }
+      </div>
+    </section>
+
+    <!-- 블록 8. 작업 로그: M2에서 GitHub 커밋과 마일스톤을 붙인다. 지금은 빈 상태. -->
+    <section class="sec" id="log">
+      <h2 class="lbl">작업 로그</h2>
+      <div class="body">
+        <p class="is-todo">아직 기록된 작업 로그가 없습니다.</p>
+      </div>
+    </section>
+  </article>
+</Base>

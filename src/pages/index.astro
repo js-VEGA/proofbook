@@ -1,0 +1,45 @@
+---
+import Base from '../layouts/Base.astro';
+import ProjectCard from '../components/ProjectCard.astro';
+import { getProjects } from '../lib/projects';
+
+const projects = await getProjects();
+// 홈 임시 버전: 진행 중 2개 + 대표 3개. 이번 주 논문과 히트맵은 M2·M3에서 넣는다 (plan.md 9장).
+const active = projects.filter((p) => p.data.status === 'active').slice(0, 2);
+const featured = projects.filter((p) => p.data.featured).slice(0, 3);
+---
+
+<Base>
+  <section class="hero">
+    <h1>
+      만든 것과 읽은 것을, <span class="mark">증거와 함께</span> 남깁니다.<sup>1</sup>
+    </h1>
+    <p class="foot">
+      <sup>1</sup>완료한 프로젝트에 결과 수치가 없거나 공개 프로젝트에 레포가 없으면, 이 사이트는 빌드 단계에서 멈춥니다.
+    </p>
+    <p class="who">임진성의 프로젝트·논문·노트 아카이브.</p>
+  </section>
+
+  <section class="home-sec" aria-labelledby="now">
+    <h2 class="sec-title" id="now">지금 하는 일</h2>
+    {
+      active.length > 0 ? (
+        <ul class="grid">{active.map((project) => <ProjectCard project={project} />)}</ul>
+      ) : (
+        <p class="empty">진행 중인 프로젝트가 없습니다. 예정된 프로젝트는 목록에서 볼 수 있습니다.</p>
+      )
+    }
+  </section>
+
+  <section class="home-sec" aria-labelledby="featured">
+    <h2 class="sec-title" id="featured">대표 프로젝트</h2>
+    {
+      featured.length > 0 ? (
+        <ul class="grid">{featured.map((project) => <ProjectCard project={project} />)}</ul>
+      ) : (
+        <p class="empty">대표 프로젝트는 완료한 프로젝트 중에서 고릅니다.</p>
+      )
+    }
+    <p class="more"><a href="/projects/">전체 프로젝트 보기 →</a></p>
+  </section>
+</Base>

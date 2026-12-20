@@ -1,0 +1,64 @@
+---
+// import './x.css' : Astro가 CSS를 빌드에 포함시킨다. 폰트도 npm 패키지에서 가져와 같은 도메인으로 서빙한다(외부 요청 없음).
+import '@fontsource/noto-serif-kr/700.css';
+import '@fontsource/jetbrains-mono/latin-400.css';
+import '@fontsource/jetbrains-mono/latin-600.css';
+import 'pretendard/dist/web/variable/pretendardvariable-dynamic-subset.css';
+import '../styles/global.css';
+
+// interface Props : 이 레이아웃이 받는 인자의 모양. C++ 함수의 매개변수 struct처럼 컴파일 때 검사된다.
+interface Props {
+  title?: string;
+  description?: string;
+}
+// Astro.props : 호출한 쪽이 넘긴 인자. 구조분해 + 기본값(= ...)은 C++17 structured binding과 비슷하게 읽으면 된다.
+const { title, description = '프로젝트·논문·노트 아카이브. 결과 수치와 증거를 함께 남깁니다.' } = Astro.props;
+const fullTitle = title ? `${title} · proofbook` : 'proofbook';
+const path = Astro.url.pathname;
+const nav = [
+  { href: '/projects/', label: '프로젝트' },
+  { href: '/about/', label: '소개' },
+];
+---
+
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{fullTitle}</title>
+    <meta name="description" content={description} />
+    <meta name="color-scheme" content="light dark" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="generator" content={Astro.generator} />
+  </head>
+  <body>
+    <a class="skip" href="#main">본문으로 건너뛰기</a>
+    <header class="site-head">
+      <div class="wrap">
+        <a class="brand" href="/">proofbook</a>
+        <nav class="nav" aria-label="주 메뉴">
+          {
+            nav.map((n) => (
+              <a href={n.href} aria-current={path.startsWith(n.href) ? 'page' : undefined}>
+                {n.label}
+              </a>
+            ))
+          }
+        </nav>
+      </div>
+    </header>
+    <main id="main" class="wrap">
+      <slot />
+    </main>
+    <footer class="site-foot">
+      <div class="wrap">
+        <p>
+          증거 표시 읽는 법: <sup>1</sup>레포 · <sup>2</sup>재현 명령 · <sup>3</sup>결과 · <sup>4</sup>노트 · <sup>5</sup>데모.
+          파란색은 있는 것, 회색은 아직 없는 것입니다.
+        </p>
+        <p><a href="https://github.com/js-VEGA">github.com/js-VEGA</a></p>
+      </div>
+    </footer>
+  </body>
+</html>
