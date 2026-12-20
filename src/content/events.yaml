@@ -1,0 +1,12 @@
+# 수상·학회·자격증 등 타임라인 이벤트 (/timeline은 M4).
+# TODO: date 1970-01-01은 "아직 안 채움" 표시다. 실제 발표일로 바꿀 것.
+- id: haccp-contest-award
+  date: 1970-01-01
+  kind: award
+  title: 해썹인증원 공공데이터 경진대회 장려상
+  project: haccp-contest
+- id: naeil-ai-jindan-finalist
+  date: 1970-01-01
+  kind: award
+  title: 고용24 AI 해커톤 결선 진출, 참가상
+  project: naeil-ai-jindan
