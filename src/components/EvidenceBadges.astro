@@ -16,13 +16,13 @@ const items = evidenceOf(project);
       <li class="cite" data-on={it.on ? 'yes' : 'no'}>
         {links && it.on && it.href ? (
           <a href={it.href}>
-            <sup aria-hidden="true">{it.n}</sup>
+            <span class="dot" aria-hidden="true" />
             {it.label}
             <span class="sr"> 있음</span>
           </a>
         ) : (
           <span>
-            <sup aria-hidden="true">{it.n}</sup>
+            <span class="dot" aria-hidden="true" />
             {it.label}
             <span class="sr">{it.on ? ' 있음' : ' 없음'}</span>
           </span>

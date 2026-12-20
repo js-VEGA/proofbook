@@ -25,9 +25,7 @@ const { id, data: p } = project;
   <p class="card-sum">{p.summary}</p>
   {
     p.headline ? (
-      <p class="claim">
-        <span class="mark">{p.headline}</span>
-      </p>
+      <p class="claim">{p.headline}</p>
     ) : (
       <p class="claim is-empty">결과 대기 중</p>
     )

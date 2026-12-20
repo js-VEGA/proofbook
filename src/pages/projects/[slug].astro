@@ -82,10 +82,7 @@ const typeCounts = [...new Set(logs.map((l) => l.type))].map((t) => [t, logs.fil
       <div class="body">
         {
           p.headline ? (
-            <p class="claim big">
-              <span class="mark">{p.headline}</span>
-              <sup>3</sup>
-            </p>
+            <p class="claim big">{p.headline}</p>
           ) : (
             <p class="is-todo">아직 결과가 없습니다. 실험이 끝나면 한 줄 요약과 결과표가 여기에 들어갑니다.</p>
           )
