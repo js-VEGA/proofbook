@@ -1,1 +1,18 @@
-{}
+{
+  "naeil-ai-jindan": {
+    "repo": "js-VEGA/naeil-ai-jindan",
+    "url": "https://github.com/js-VEGA/naeil-ai-jindan",
+    "stars": 0,
+    "language": "JavaScript",
+    "pushedAt": "2026-11-04T12:57:36Z",
+    "archived": false
+  },
+  "proofbook": {
+    "repo": "js-VEGA/proofbook",
+    "url": "https://github.com/js-VEGA/proofbook",
+    "stars": 0,
+    "language": "Astro",
+    "pushedAt": "2026-12-20T01:41:02Z",
+    "archived": false
+  }
+}

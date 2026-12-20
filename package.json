@@ -9,7 +9,9 @@
     "dev": "astro dev",
     "build": "astro check && astro build",
     "preview": "astro preview",
-    "astro": "astro"
+    "astro": "astro",
+    "sync": "node scripts/sync-github.ts",
+    "log": "node scripts/add-log.ts"
   },
   "dependencies": {
     "@fontsource/jetbrains-mono": "^5.3.1",

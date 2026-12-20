@@ -1,0 +1,470 @@
+[
+  {
+    "sha": "382f7b59b353a65c70f0aa47b3790a8de31e3314",
+    "date": "2026-11-04T12:57:33Z",
+    "url": "https://github.com/js-VEGA/naeil-ai-jindan/commit/382f7b59b353a65c70f0aa47b3790a8de31e3314",
+    "message": "진단 결과: 시간 요약을 먼저, 예시 상황 상자는 요약과 과업별 진단 사이로(사용자 요청)"
+  },
+  {
+    "sha": "50b2422daf4e6e23aa3071cabbc16592ecde4850",
+    "date": "2026-11-03T15:20:02Z",
+    "url": "https://github.com/js-VEGA/naeil-ai-jindan/commit/50b2422daf4e6e23aa3071cabbc16592ecde4850",
+    "message": "기획안 약속 판정 3개 반영: 자기 재판정 κ 0.56, 기준선 어긋난 직업 86과업 중 틀림 0개, 훈련과정 관련도(과업 경로 68%·키워드 100%)"
+  },
+  {
+    "sha": "c2781ddb692eb61efe532db336f4f0370a193c1d",
+    "date": "2026-11-03T11:39:59Z",
+    "url": "https://github.com/js-VEGA/naeil-ai-jindan/commit/c2781ddb692eb61efe532db336f4f0370a193c1d",
+    "message": "진행 기록: 11/3 전체 셀프 검증"
+  },
+  {
+    "sha": "cc114b3780eb7cfc0ace292d18990e838075a33a",
+    "date": "2026-11-03T11:39:28Z",
+    "url": "https://github.com/js-VEGA/naeil-ai-jindan/commit/cc114b3780eb7cfc0ace292d18990e838075a33a",
+    "message": "내 상황 반영 보기에서 492개 중 위치 카드가 일반 진단 기준임을 밝힘(요약 0%와 위치 20%가 모순처럼 보임)"
+  },
+  {
+    "sha": "94930cac6a9c77c88d037a9944bce2d99d020dda",
+    "date": "2026-11-03T11:36:00Z",
+    "url": "https://github.com/js-VEGA/naeil-ai-jindan/commit/94930cac6a9c77c88d037a9944bce2d99d020dda",
+    "message": "90일 계획 글에 내부 용어(courseId·null)가 나오지 않게: 프롬프트 문구 수정, 서버에서 해당 문장 거름, 시험 추가"
+  },
+  {
+    "sha": "169bcf80f8b969daf2bf58e7b945b93944bb5db6",
+    "date": "2026-11-03T11:33:18Z",
+    "url": "https://github.com/js-VEGA/naeil-ai-jindan/commit/169bcf80f8b969daf2bf58e7b945b93944bb5db6",
+    "message": "90일 계획에 보내는 줄어드는 시간을 화면과 같은 5분 단위로(화면 25분, 계획 24분 불일치)"
+  },
+  {
+    "sha": "70f461f1a094d02e28517dfc51e626cb00374521",
+    "date": "2026-11-03T11:30:58Z",
+    "url": "https://github.com/js-VEGA/naeil-ai-jindan/commit/70f461f1a094d02e28517dfc51e626cb00374521",
+    "message": "전수 점검 수정: 근거 문장 조사 오류, AI 호출 대기 상한, 위치 표현, 원문 띄어쓰기, 위치 표시줄 터치 높이"
+  },
+  {
+    "sha": "c32ac9da15eceacdacf3608e8ca4b0db56dbaa25",
+    "date": "2026-11-02T11:54:36Z",
+    "url": "https://github.com/js-VEGA/naeil-ai-jindan/commit/c32ac9da15eceacdacf3608e8ca4b0db56dbaa25",
+    "message": "기획안 약속 이행용 판정 도구 3개: 100과업 자기 재판정, 기준선과 어긋난 직업 검토, 훈련과정 관련도"
+  },
+  {
+    "sha": "c3d6941c2acccd02711eab29454eb1bed57548ed",
+    "date": "2026-11-02T05:18:13Z",
+    "url": "https://github.com/js-VEGA/naeil-ai-jindan/commit/c3d6941c2acccd02711eab29454eb1bed57548ed",
+    "message": "첫 화면 오른쪽 상자를 왼쪽과 같은 높이로 맞추고 하는 일로 찾기를 PC에서 기본으로 펼침"
+  },
+  {
+    "sha": "dc301f24bf53d4ad6300d3b67d5cb0834e4e5735",
+    "date": "2026-11-02T03:52:36Z",
+    "url": "https://github.com/js-VEGA/naeil-ai-jindan/commit/dc301f24bf53d4ad6300d3b67d5cb0834e4e5735",
+    "message": "상담에 가져갈 한 장: 복사될 내용을 5칸으로 펼치고 역량·과정·계획·물어볼 점을 담음"
+  },
+  {
+    "sha": "4e6e5ded48a04bf57671fcb693fd634859a641f8",
+    "date": "2026-11-01T15:17:42Z",
+    "url": "https://github.com/js-VEGA/naeil-ai-jindan/commit/4e6e5ded48a04bf57671fcb693fd634859a641f8",
+    "message": "PC 진단 결과를 두 층으로 정리하고 선택 표시 슬라이드와 눌림 조작감 추가"
+  },
+  {
+    "sha": "220a969a7f9030381dd21af0d6321a8fb68cc128",
+    "date": "2026-11-01T14:44:30Z",
+    "url": "https://github.com/js-VEGA/naeil-ai-jindan/commit/220a969a7f9030381dd21af0d6321a8fb68cc128",
+    "message": "진행 기록 갱신: 실시간 AI 체감 보강 측정값, 제출 항목과 키 재발급 불가 반영"
+  },
+  {
+    "sha": "71ee7600b73eb5123242a715556c0eb793be6150",
+    "date": "2026-11-01T14:39:57Z",
+    "url": "https://github.com/js-VEGA/naeil-ai-jindan/commit/71ee7600b73eb5123242a715556c0eb793be6150",
+    "message": "재판정 표시 오류 수정: 바뀌지 않은 과업의 역할 유지, 예시 문장을 분명하게, 결론 카드의 비중 표현 수정"
+  },
+  {
+    "sha": "04571f084a4ff85a725fb6b295205d929a4de909",
+    "date": "2026-11-01T14:36:22Z",
+    "url": "https://github.com/js-VEGA/naeil-ai-jindan/commit/04571f084a4ff85a725fb6b295205d929a4de909",
+    "message": "실시간 AI를 첫 화면에서 체험: 예시 상황 한 번 누르기, 전후 비교 카드, 매트릭스 결론과 90일 계획 연결"
+  },
+  {
+    "sha": "61ecea9943206162d935fc4475204b43b1b9d780",
+    "date": "2026-11-01T13:57:00Z",
+    "url": "https://github.com/js-VEGA/naeil-ai-jindan/commit/61ecea9943206162d935fc4475204b43b1b9d780",
+    "message": "보안 보강(다른 출처 차단, 고용24 호출 제한), NCS 2차 판정 반영, 직접 입력 근거 해요체"
+  },
+  {
+    "sha": "a02f69478734abade187598aeb060f3253e0c473",
+    "date": "2026-10-31T10:41:56Z",
+    "url": "https://github.com/js-VEGA/naeil-ai-jindan/commit/a02f69478734abade187598aeb060f3253e0c473",
+    "message": "줄바꿈 전수 점검과 보정, 머리글 정리, 처리방침 링크 제거, 하는 일로 찾기 기다림 화면, 휴대폰 매트릭스 배치"
+  },
+  {
+    "sha": "23a02b3208a7f02bdad3d08f1731819328859308",
+    "date": "2026-10-31T02:00:43Z",
+    "url": "https://github.com/js-VEGA/naeil-ai-jindan/commit/23a02b3208a7f02bdad3d08f1731819328859308",
+    "message": "해요체 통일, 전망 문장 끊김 수정, 조사 오류 수정, NCS 1차 판정 무효 처리와 2차 판정 도구"
+  },
+  {
+    "sha": "10bb8f639747e67e0b29bbde41085b73b658cdd5",
+    "date": "2026-10-30T15:14:15Z",
+    "url": "https://github.com/js-VEGA/naeil-ai-jindan/commit/10bb8f639747e67e0b29bbde41085b73b658cdd5",
+    "message": "직업 정보 숫자에 뜻 붙이기: 능력·지식·환경을 직업 내 5점과 전체 직업 위치로, 만족도 492개 복구, 휴대폰 비교 표 이름, 전환 오류 처리"
+  },
+  {
+    "sha": "0a69e3896f0b711a6efd64bcb457b0e0fba45191",
+    "date": "2026-10-30T14:45:58Z",
+    "url": "https://github.com/js-VEGA/naeil-ai-jindan/commit/0a69e3896f0b711a6efd64bcb457b0e0fba45191",
+    "message": "핵심 연결을 흐름도로: 번호 칸과 화살표, 과정 수 강조, 남아서 적응 제목 바로 아래로 이동, 조회 실패 표시"
+  },
+  {
+    "sha": "59512288de5ba51b6e7223b68cafa54a3f06bf72",
+    "date": "2026-10-30T13:09:36Z",
+    "url": "https://github.com/js-VEGA/naeil-ai-jindan/commit/59512288de5ba51b6e7223b68cafa54a3f06bf72",
+    "message": "NCS 매칭 판정 도구, 훈련과정 저장본에 AI 활용 분야 추가"
+  },
+  {
+    "sha": "10f05771e898ef473b4ec6e3ebf9b62ead7ed145",
+    "date": "2026-10-30T13:06:13Z",
+    "url": "https://github.com/js-VEGA/naeil-ai-jindan/commit/10f05771e898ef473b4ec6e3ebf9b62ead7ed145",
+    "message": "기획안 대조 반영: 과업→NCS→AI 과정 연결, 경로 안내 규칙, 판단 보류, 요약 복사, 검증 결과 페이지"
+  },
+  {
+    "sha": "370e04960e5bee77b98ebe7fc6743b97cfc10ba3",
+    "date": "2026-10-30T12:39:45Z",
+    "url": "https://github.com/js-VEGA/naeil-ai-jindan/commit/370e04960e5bee77b98ebe7fc6743b97cfc10ba3",
+    "message": "안전장치와 시험, 엔노이아 내용 보강: 쉬운 근거·일 나누기·직업 요약, NCS 연결 확대, 인접 직업 겹침·새로 익힐 일"
+  },
+  {
+    "sha": "ebbcbf9f7ed1cc291da2409ae2729732160fa40e",
+    "date": "2026-10-30T09:17:00Z",
+    "url": "https://github.com/js-VEGA/naeil-ai-jindan/commit/ebbcbf9f7ed1cc291da2409ae2729732160fa40e",
+    "message": "화면 크기별 UI 다듬기: 노출 비중 두 칸, 과업 색 띠, 능력단위 행 압축, PC 매트릭스 나란히, 태블릿 배치, 줄바꿈"
+  },
+  {
+    "sha": "bb382076282cee57f9258d5f7905fe910e5ebcdc",
+    "date": "2026-10-30T08:21:49Z",
+    "url": "https://github.com/js-VEGA/naeil-ai-jindan/commit/bb382076282cee57f9258d5f7905fe910e5ebcdc",
+    "message": "MVP 점검 후속: 능력단위 재매칭, 노출 비중 표시, 다음 단계 순서, 내 예상 기능 제거"
+  },
+  {
+    "sha": "2495d6ed6f2f18c80c67daf2b99caf67527d1d0d",
+    "date": "2026-10-30T07:52:35Z",
+    "url": "https://github.com/js-VEGA/naeil-ai-jindan/commit/2495d6ed6f2f18c80c67daf2b99caf67527d1d0d",
+    "message": "진행 기록: MVP 관점 전체 점검"
+  },
+  {
+    "sha": "2549fca20a199bdaa2a77a3dfc096d33d19d431a",
+    "date": "2026-10-30T07:52:23Z",
+    "url": "https://github.com/js-VEGA/naeil-ai-jindan/commit/2549fca20a199bdaa2a77a3dfc096d33d19d431a",
+    "message": "많이 찾는 직업 칩 2개(보험모집인·웹개발자)가 이름 불일치로 빠지던 것 수정"
+  },
+  {
+    "sha": "10312ef6e4d1ff2b5c7e05e8f03c29777a44445a",
+    "date": "2026-10-30T07:33:28Z",
+    "url": "https://github.com/js-VEGA/naeil-ai-jindan/commit/10312ef6e4d1ff2b5c7e05e8f03c29777a44445a",
+    "message": "검색 동의어, AI로 하는 일로 직업 찾기, WebKit에서 찾은 기다림 화면 위치 수정"
+  },
+  {
+    "sha": "9cab23051acd5fe65abba2c3ffb2e2ee4a858a8e",
+    "date": "2026-10-30T07:17:36Z",
+    "url": "https://github.com/js-VEGA/naeil-ai-jindan/commit/9cab23051acd5fe65abba2c3ffb2e2ee4a858a8e",
+    "message": "처리방침 가운데 정렬, Safari·아이폰 아이콘, 사용자 테스트 진행표"
+  },
+  {
+    "sha": "8a02604f02ac770fb490dfc0282a2469ea59aae2",
+    "date": "2026-10-30T03:57:03Z",
+    "url": "https://github.com/js-VEGA/naeil-ai-jindan/commit/8a02604f02ac770fb490dfc0282a2469ea59aae2",
+    "message": "90일 계획: 과업 없는 요청은 AI를 부르지 않고 거절"
+  },
+  {
+    "sha": "013c44bde33632f04e2e9fd27a22a6206a00a5af",
+    "date": "2026-10-30T03:55:52Z",
+    "url": "https://github.com/js-VEGA/naeil-ai-jindan/commit/013c44bde33632f04e2e9fd27a22a6206a00a5af",
+    "message": "개인정보 처리방침·이용 안내 화면, 서버 메모리 보관 기한, 다음 단계 연결"
+  },
+  {
+    "sha": "1b65361d3334c8b299afc5ef2e7a3662b4043c45",
+    "date": "2026-10-29T02:47:23Z",
+    "url": "https://github.com/js-VEGA/naeil-ai-jindan/commit/1b65361d3334c8b299afc5ef2e7a3662b4043c45",
+    "message": "진행 기록에 라이브 확인 수치 추가"
+  },
+  {
+    "sha": "257c52c87a471e59975be8d86dd37c3f5fbcc0f1",
+    "date": "2026-10-29T02:45:25Z",
+    "url": "https://github.com/js-VEGA/naeil-ai-jindan/commit/257c52c87a471e59975be8d86dd37c3f5fbcc0f1",
+    "message": "기획안 기능 ⑥ 역량×노출 매트릭스, 과업-NCS 의미 매칭, 그래프·기다림 화면 추가"
+  },
+  {
+    "sha": "1e90ddcac4040b3c2883bcc5a43590feef595068",
+    "date": "2026-10-29T01:09:40Z",
+    "url": "https://github.com/js-VEGA/naeil-ai-jindan/commit/1e90ddcac4040b3c2883bcc5a43590feef595068",
+    "message": "제출 문서에 줄어드는 시간 추정 방식 명시"
+  },
+  {
+    "sha": "c7b6c87520a0ecff5191963da2cb24d810f8b3e2",
+    "date": "2026-10-29T01:09:30Z",
+    "url": "https://github.com/js-VEGA/naeil-ai-jindan/commit/c7b6c87520a0ecff5191963da2cb24d810f8b3e2",
+    "message": "진행 기록 수치를 라이브 실측으로 수정"
+  },
+  {
+    "sha": "a04c491ea09d1ee42390cc810e77c83614f2cf4e",
+    "date": "2026-10-29T01:08:34Z",
+    "url": "https://github.com/js-VEGA/naeil-ai-jindan/commit/a04c491ea09d1ee42390cc810e77c83614f2cf4e",
+    "message": "줄어드는 시간 계산: AI 중심 1/2, AI 보조 1/4(내 상황 반영이 숫자에 보이게), 탭 이름 줄임"
+  },
+  {
+    "sha": "458d7e537bebff71e1c42c1d93edd24d05d189f2",
+    "date": "2026-10-29T01:05:10Z",
+    "url": "https://github.com/js-VEGA/naeil-ai-jindan/commit/458d7e537bebff71e1c42c1d93edd24d05d189f2",
+    "message": "화면을 KRDS 공공 서비스 디자인으로 전환: 요약 막대, 과업 카드, 내 상황 다시 진단 강조, 전환 애니메이션"
+  },
+  {
+    "sha": "5f3437589956a595042a77647ff57a3c2cf52b47",
+    "date": "2026-10-29T00:46:46Z",
+    "url": "https://github.com/js-VEGA/naeil-ai-jindan/commit/5f3437589956a595042a77647ff57a3c2cf52b47",
+    "message": "마감 1주 일정 정리"
+  },
+  {
+    "sha": "1dc8d7712f38625dbf02935605475716fd2a9ebc",
+    "date": "2026-10-29T00:45:27Z",
+    "url": "https://github.com/js-VEGA/naeil-ai-jindan/commit/1dc8d7712f38625dbf02935605475716fd2a9ebc",
+    "message": "코드 리뷰 반영: 호출 시간 상한, 오래된 응답 무시, 경계 문자 우회, 비정상 요청 400, 바뀜 표시 계산"
+  },
+  {
+    "sha": "c67c38ae560ee0c07cdcb4cea43bf1467ba814c1",
+    "date": "2026-10-29T00:41:45Z",
+    "url": "https://github.com/js-VEGA/naeil-ai-jindan/commit/c67c38ae560ee0c07cdcb4cea43bf1467ba814c1",
+    "message": "파비콘·공유 미리보기·메타, 점검 기록"
+  },
+  {
+    "sha": "800dae25c207e439336719e461d762a1720c60a0",
+    "date": "2026-10-29T00:40:02Z",
+    "url": "https://github.com/js-VEGA/naeil-ai-jindan/commit/800dae25c207e439336719e461d762a1720c60a0",
+    "message": "LLM 용어를 생성형 AI로 표시, 내 상황 과업 한도 40개, 공유 IP 대비 시간당 한도 상향"
+  },
+  {
+    "sha": "39dea9eff02e9ec5bef8f6cb809b9e6ea020954d",
+    "date": "2026-10-28T13:19:58Z",
+    "url": "https://github.com/js-VEGA/naeil-ai-jindan/commit/39dea9eff02e9ec5bef8f6cb809b9e6ea020954d",
+    "message": "직업 정보 탭에 일의 조건(212D04·D01·D50) 추가, 제출 문서 초안"
+  },
+  {
+    "sha": "136a2b4288d58578fcae3370b3b77074eee2dbd7",
+    "date": "2026-10-28T13:17:13Z",
+    "url": "https://github.com/js-VEGA/naeil-ai-jindan/commit/136a2b4288d58578fcae3370b3b77074eee2dbd7",
+    "message": "30과업 점검 결과 집계: 동의 29/30"
+  },
+  {
+    "sha": "a42ac837f609cddf94521fa8f3d828108e4fbdab",
+    "date": "2026-10-28T12:42:47Z",
+    "url": "https://github.com/js-VEGA/naeil-ai-jindan/commit/a42ac837f609cddf94521fa8f3d828108e4fbdab",
+    "message": "키 노출 점검과 성능 기록"
+  },
+  {
+    "sha": "885851b9923a4b5d50a2f47e42f44d18cad46385",
+    "date": "2026-10-28T12:42:07Z",
+    "url": "https://github.com/js-VEGA/naeil-ai-jindan/commit/885851b9923a4b5d50a2f47e42f44d18cad46385",
+    "message": "접근성 점검 반영, Esc로 닫기, 내 상황 안내 추가"
+  },
+  {
+    "sha": "20da339b6699ce88d8bedc987383a00e42927f34",
+    "date": "2026-10-28T12:17:27Z",
+    "url": "https://github.com/js-VEGA/naeil-ai-jindan/commit/20da339b6699ce88d8bedc987383a00e42927f34",
+    "message": "내 상황 민감도 실험 결과와 보고서"
+  },
+  {
+    "sha": "636bdd10fec89178fe49eb6140bf881db78d07a1",
+    "date": "2026-10-28T12:09:15Z",
+    "url": "https://github.com/js-VEGA/naeil-ai-jindan/commit/636bdd10fec89178fe49eb6140bf881db78d07a1",
+    "message": "30과업 점검을 버튼식 HTML로 제공"
+  },
+  {
+    "sha": "565ec789241b223c3ccc2da5574eebd6df8a2e7a",
+    "date": "2026-10-28T12:00:15Z",
+    "url": "https://github.com/js-VEGA/naeil-ai-jindan/commit/565ec789241b223c3ccc2da5574eebd6df8a2e7a",
+    "message": "첫 화면 순서 개편, 비정상 응답 검증, 내 상황 민감도 실험 스크립트"
+  },
+  {
+    "sha": "77d5ac043af19c6eec5d52b8dcc5386711b4da8e",
+    "date": "2026-10-28T09:43:07Z",
+    "url": "https://github.com/js-VEGA/naeil-ai-jindan/commit/77d5ac043af19c6eec5d52b8dcc5386711b4da8e",
+    "message": "비는 시간 방(지금/AI 도구를 쓴 뒤 전환), 내 하루 탭, 탭 5개"
+  },
+  {
+    "sha": "cc73e55b84763ed1be64d8f8e8d6693aca0b1800",
+    "date": "2026-10-28T09:23:12Z",
+    "url": "https://github.com/js-VEGA/naeil-ai-jindan/commit/cc73e55b84763ed1be64d8f8e8d6693aca0b1800",
+    "message": "평면도 화면을 탭 4개로 분리, 방 상세 시트, 경로 카드, 글씨 확대"
+  },
+  {
+    "sha": "80976ee50253f1337821f76f05c725224f88f12e",
+    "date": "2026-10-28T09:12:28Z",
+    "url": "https://github.com/js-VEGA/naeil-ai-jindan/commit/80976ee50253f1337821f76f05c725224f88f12e",
+    "message": "hallmark 점검 반영: 대시·화살표·가운뎃점·eyebrow 제거, 간격 4px 단위, 프로필 접기"
+  },
+  {
+    "sha": "8ec43a4ffc347fb6193ddbc2693fe5c1b8e5a95c",
+    "date": "2026-10-28T09:10:50Z",
+    "url": "https://github.com/js-VEGA/naeil-ai-jindan/commit/8ec43a4ffc347fb6193ddbc2693fe5c1b8e5a95c",
+    "message": "직업 프로필·갱신된 인접 직업 데이터 배포, hallmark 스킬 추가(프로젝트 범위)"
+  },
+  {
+    "sha": "4dba2d29094755d413924007191c3a6fbb8f37a4",
+    "date": "2026-10-28T00:56:05Z",
+    "url": "https://github.com/js-VEGA/naeil-ai-jindan/commit/4dba2d29094755d413924007191c3a6fbb8f37a4",
+    "message": "직업 프로필, 하루 순서 보기, 내 예상 먼저(B), 90일 계획(E)"
+  },
+  {
+    "sha": "8c289cd76cf5826982819673de4ede6c189b69f4",
+    "date": "2026-10-28T00:53:04Z",
+    "url": "https://github.com/js-VEGA/naeil-ai-jindan/commit/8c289cd76cf5826982819673de4ede6c189b69f4",
+    "message": "90일 계획 API, 직업 프로필 데이터, 인접 직업 유사도에 지식 항목 포함"
+  },
+  {
+    "sha": "a9588c12d3c811c08811111349d566904d556bf9",
+    "date": "2026-10-28T00:47:49Z",
+    "url": "https://github.com/js-VEGA/naeil-ai-jindan/commit/a9588c12d3c811c08811111349d566904d556bf9",
+    "message": "AI 중심/보조를 빗금의 양과 글자로 구분, 방 설명 추가"
+  },
+  {
+    "sha": "bc538cf74a3e940a9f4dd552a0905179fe4389ed",
+    "date": "2026-10-28T00:26:32Z",
+    "url": "https://github.com/js-VEGA/naeil-ai-jindan/commit/bc538cf74a3e940a9f4dd552a0905179fe4389ed",
+    "message": "내 일 평면도로 화면 전면 개편: 평면도·내 상황 반영·즉시 재심, 방 이름, 디자인 규칙"
+  },
+  {
+    "sha": "d73aceed5b9ad5f1f64f51754da7e808ddf14983",
+    "date": "2026-10-27T15:21:51Z",
+    "url": "https://github.com/js-VEGA/naeil-ai-jindan/commit/d73aceed5b9ad5f1f64f51754da7e808ddf14983",
+    "message": "실시간 AI: 내 상황 반영 재판정(/api/context), 이의 즉시 재심(/api/review)"
+  },
+  {
+    "sha": "ab2155a2ca7109487a96d1193229e1b65cf43f69",
+    "date": "2026-10-27T14:27:59Z",
+    "url": "https://github.com/js-VEGA/naeil-ai-jindan/commit/ab2155a2ca7109487a96d1193229e1b65cf43f69",
+    "message": "100과업 사람-AI 일치도 결과와 제품 방향 재점검 기록"
+  },
+  {
+    "sha": "e1a7e2a2dd57aedb63fe379c0b1c158463d74e49",
+    "date": "2026-10-27T14:13:53Z",
+    "url": "https://github.com/js-VEGA/naeil-ai-jindan/commit/e1a7e2a2dd57aedb63fe379c0b1c158463d74e49",
+    "message": "훈련과정 저장본, 포커스 이동, 결과 해설, 100과업 평가 스크립트"
+  },
+  {
+    "sha": "8746eafdb328681b6cdc34ffb0b37881359b5759",
+    "date": "2026-10-27T13:56:59Z",
+    "url": "https://github.com/js-VEGA/naeil-ai-jindan/commit/8746eafdb328681b6cdc34ffb0b37881359b5759",
+    "message": "검색창 안내 문구 단축, 진행 기록"
+  },
+  {
+    "sha": "8d3e4a35537900508b37581dad293852cec6b0a9",
+    "date": "2026-10-27T13:52:06Z",
+    "url": "https://github.com/js-VEGA/naeil-ai-jindan/commit/8d3e4a35537900508b37581dad293852cec6b0a9",
+    "message": "사용성 개선: 단계 표시, 자주 찾는 직업, 하단 고정 결과 버튼, 터치 크기, 다크모드 대비"
+  },
+  {
+    "sha": "db622fa256f00426d549b4d2830307c9ec79795b",
+    "date": "2026-10-27T13:42:55Z",
+    "url": "https://github.com/js-VEGA/naeil-ai-jindan/commit/db622fa256f00426d549b4d2830307c9ec79795b",
+    "message": "긴급: effect가 함수 아닌 값을 돌려줘 화면이 하얗게 되던 오류 수정"
+  },
+  {
+    "sha": "80061d7f2511cdfacdcaded953a7cdb720e8c076",
+    "date": "2026-10-27T10:22:42Z",
+    "url": "https://github.com/js-VEGA/naeil-ai-jindan/commit/80061d7f2511cdfacdcaded953a7cdb720e8c076",
+    "message": "인접 직업 3개와 결과 화면 개편(요약 크게, 근거 접기)"
+  },
+  {
+    "sha": "94b80d6861e8bb7a74c4956f5a7a3eaa71de0af9",
+    "date": "2026-10-27T10:14:12Z",
+    "url": "https://github.com/js-VEGA/naeil-ai-jindan/commit/94b80d6861e8bb7a74c4956f5a7a3eaa71de0af9",
+    "message": "훈련과정을 NCS 세분류로 조회, 이의 신청 폼 연결, 잡케어 캡처 추가"
+  },
+  {
+    "sha": "41d38ba915d690319cfc0211680c2b9df67a0987",
+    "date": "2026-10-26T12:18:36Z",
+    "url": "https://github.com/js-VEGA/naeil-ai-jindan/commit/41d38ba915d690319cfc0211680c2b9df67a0987",
+    "message": "NCS 세분류 AI 선택(398직업)"
+  },
+  {
+    "sha": "54ca8772e66abc135a7251e37f994aca9b12a733",
+    "date": "2026-10-26T12:14:49Z",
+    "url": "https://github.com/js-VEGA/naeil-ai-jindan/commit/54ca8772e66abc135a7251e37f994aca9b12a733",
+    "message": "직업별 NCS 능력단위 후보 수집(215L11)"
+  },
+  {
+    "sha": "f857fe61d9b5fd54af8750271dbae1f528747078",
+    "date": "2026-10-26T12:07:07Z",
+    "url": "https://github.com/js-VEGA/naeil-ai-jindan/commit/f857fe61d9b5fd54af8750271dbae1f528747078",
+    "message": "NCS 분류 수집, 212D07 재수집, 전 직업 기준선 검증"
+  },
+  {
+    "sha": "9592c2c47f223bca2e0dbcb13808c4b7511f17f7",
+    "date": "2026-10-26T11:57:53Z",
+    "url": "https://github.com/js-VEGA/naeil-ai-jindan/commit/9592c2c47f223bca2e0dbcb13808c4b7511f17f7",
+    "message": "docs: 실제 비용, 실시간 채점 검증, 사용자 할 일 정리"
+  },
+  {
+    "sha": "001e440a00e3f6726d6e9efa83f9452c0fcb1f61",
+    "date": "2026-10-26T11:56:34Z",
+    "url": "https://github.com/js-VEGA/naeil-ai-jindan/commit/001e440a00e3f6726d6e9efa83f9452c0fcb1f61",
+    "message": "직접 입력 과업 실시간 채점, 시간 비중, 검증용 자료"
+  },
+  {
+    "sha": "65a225e0ad46b4b4b039e598cb850e11c8bd6b3b",
+    "date": "2026-10-26T11:39:12Z",
+    "url": "https://github.com/js-VEGA/naeil-ai-jindan/commit/65a225e0ad46b4b4b039e598cb850e11c8bd6b3b",
+    "message": "docs: Vercel 배포 막힘 원인 기록, 커밋 작성자 변경"
+  },
+  {
+    "sha": "32ab67ef06db10090d3888f8801825a48af3750e",
+    "date": "2026-10-26T11:33:42Z",
+    "url": "https://github.com/js-VEGA/naeil-ai-jindan/commit/32ab67ef06db10090d3888f8801825a48af3750e",
+    "message": "전 직업 492개 웹 데이터와 직업 검색"
+  },
+  {
+    "sha": "b793455029fb0b3b89c2d16cd5612828cf1da48d",
+    "date": "2026-10-26T11:32:28Z",
+    "url": "https://github.com/js-VEGA/naeil-ai-jindan/commit/b793455029fb0b3b89c2d16cd5612828cf1da48d",
+    "message": "전 직업 B 채점 완료와 집계"
+  },
+  {
+    "sha": "a663260d330fd2e1f8c051a65672b6db46d29232",
+    "date": "2026-10-26T10:48:36Z",
+    "url": "https://github.com/js-VEGA/naeil-ai-jindan/commit/a663260d330fd2e1f8c051a65672b6db46d29232",
+    "message": "docs: 키 추가 확인, 319L01 정상, 215L11 URL 확인 필요"
+  },
+  {
+    "sha": "5c573b8a0348d839a36fbc168f271c801eb6fece",
+    "date": "2026-10-26T10:41:52Z",
+    "url": "https://github.com/js-VEGA/naeil-ai-jindan/commit/5c573b8a0348d839a36fbc168f271c801eb6fece",
+    "message": "B 방식 82과업 검증 결과와 서비스별 키 이름 반영"
+  },
+  {
+    "sha": "b3e19c7b40fa1adfdb782f4a89bb26c177f63708",
+    "date": "2026-10-26T10:25:56Z",
+    "url": "https://github.com/js-VEGA/naeil-ai-jindan/commit/b3e19c7b40fa1adfdb782f4a89bb26c177f63708",
+    "message": "B 방식 채점 준비와 실행 보호장치"
+  },
+  {
+    "sha": "31a8f515114ae6d56d2121142c4bf36bccbca097",
+    "date": "2026-10-23T07:57:39Z",
+    "url": "https://github.com/js-VEGA/naeil-ai-jindan/commit/31a8f515114ae6d56d2121142c4bf36bccbca097",
+    "message": "과업 아님 전처리와 배치 채점 스크립트"
+  },
+  {
+    "sha": "31606e8f219308cdded7440b657a3df6ec1374cc",
+    "date": "2026-10-23T07:36:13Z",
+    "url": "https://github.com/js-VEGA/naeil-ai-jindan/commit/31606e8f219308cdded7440b657a3df6ec1374cc",
+    "message": "수집 완료, 과업 분리, 엔노이아 클라이언트와 82과업 재측정"
+  },
+  {
+    "sha": "a54163a94e0772465dcdb68654d2799bc98206bf",
+    "date": "2026-10-23T01:15:11Z",
+    "url": "https://github.com/js-VEGA/naeil-ai-jindan/commit/a54163a94e0772465dcdb68654d2799bc98206bf",
+    "message": "docs: 진행 기록 갱신"
+  },
+  {
+    "sha": "97e2d07127de45e5a71333932c2cd6eccf9900cc",
+    "date": "2026-10-23T01:14:56Z",
+    "url": "https://github.com/js-VEGA/naeil-ai-jindan/commit/97e2d07127de45e5a71333932c2cd6eccf9900cc",
+    "message": "1일차: 프로젝트 뼈대, 파일럿 사이트, 훈련과정 함수, 수집 스크립트"
+  }
+]
