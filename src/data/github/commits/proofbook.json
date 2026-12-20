@@ -1,5 +1,29 @@
 [
   {
+    "sha": "56bced162c9556ce23b41a9090a7d3a0bb9e9897",
+    "date": "2026-12-20T03:46:05Z",
+    "url": "https://github.com/js-VEGA/proofbook/commit/56bced162c9556ce23b41a9090a7d3a0bb9e9897",
+    "message": "docs(decisions): 디자인 톤 다운 결정 0006 추가"
+  },
+  {
+    "sha": "c367acf8942047bd6f52e1f62b3cf3f96aa72a6c",
+    "date": "2026-12-20T03:46:04Z",
+    "url": "https://github.com/js-VEGA/proofbook/commit/c367acf8942047bd6f52e1f62b3cf3f96aa72a6c",
+    "message": "refactor(ui): 형광펜·세리프·위첨자 제거"
+  },
+  {
+    "sha": "9457e073cb8e94d4dda375c4763fc20da43b7593",
+    "date": "2026-12-20T03:25:23Z",
+    "url": "https://github.com/js-VEGA/proofbook/commit/9457e073cb8e94d4dda375c4763fc20da43b7593",
+    "message": "docs(tasks): 임시 주소를 js-vega 서브도메인으로 갱신"
+  },
+  {
+    "sha": "bc9a06609a412f6ab69805fd234e45479a537896",
+    "date": "2026-12-20T03:21:02Z",
+    "url": "https://github.com/js-VEGA/proofbook/commit/bc9a06609a412f6ab69805fd234e45479a537896",
+    "message": "docs(tasks): M2 동기화 검증 결과와 인계 갱신"
+  },
+  {
     "sha": "ab2595363d4f6f46957b9643b039aff4dbcbaad8",
     "date": "2026-12-20T02:48:21Z",
     "url": "https://github.com/js-VEGA/proofbook/commit/ab2595363d4f6f46957b9643b039aff4dbcbaad8",
