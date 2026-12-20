@@ -36,18 +36,18 @@
 - [x] M1 완료 기준 7개 확인 (plan.md 9장) — 7개 모두 통과 (12/20)
 
 ## 사이트 M2 · GitHub 연동
-- [ ] `scripts/sync-github.ts`: 레포 메타, 커밋 200개, 기여 달력
-- [ ] 커밋 접두어 → 로그 유형 분류, 수동 로그 병합, 기본 보기 = milestone·exp
-- [ ] `npm run log` CLI
-- [ ] deploy.yml에 매일 06:00 KST 스케줄 + `[skip ci]` 데이터 커밋
-- [ ] 토큰 없이 로컬 빌드 통과, private 커밋 비노출 확인
-- [ ] 홈 히트맵
+- [x] `scripts/sync-github.ts`: 레포 메타, 커밋 200개, 기여 달력 (12/20)
+- [x] 커밋 접두어 → 로그 유형 분류, 수동 로그 병합, 기본 보기 = milestone·exp (`<details>` "전체 커밋 보기" + 유형 필터)
+- [x] `npm run log` CLI
+- [~] deploy.yml에 매일 06:00 KST 스케줄 + `[skip ci]` 데이터 커밋 — 작성·YAML 검증 완료. 첫 스케줄 실행(21:00 UTC)과 `GH_READ_TOKEN` secret 등록 뒤 확인 남음
+- [x] 토큰 없이 로컬 빌드 통과, private 커밋 비노출 확인 (private+남은 JSON 시나리오로 검증)
+- [x] 홈 히트맵
 
 ## 사이트 M3 · M4
 - [ ] M3: `/papers` 목록·상세, `/lineage`, `npm run new` (반나절)
 - [ ] M4: devdiary v1 이관, 301 리다이렉트, `/timeline`, Pagefind 검색, RSS, jslog.xyz 전환 (반나절)
 
 ## 인계 (세션이 끝날 때 갱신)
-- 마지막 세션: 세션 3 (12/20) 완료, **M1 완료**. 배포: https://proofbook.js-vega.workers.dev (Cloudflare Workers static assets, Actions `deploy` 수동 실행 성공). 배포 URL에서 360/1440px 가로 스크롤 없음(8페이지×라이트·다크 32조합), 필터·JS 끔 동작 확인.
-- 다음 세션이 할 것: ① (사용자) 시드 3개의 TODO·`1970-01-01`·`term: "TODO"`, events.yaml 날짜 채우기 ② (사용자) `paper-project-template` 레포 만들기(START-HERE.md 명령) ③ 사이트 M2(GitHub 연동).
-- 막힌 것: 없음. 참고: ① 공개 사이트에 TODO 문구와 1970.01이 보이므로 jslog.xyz 전환(M4) 전에 채울 것. ② papers·notes 첫 파일을 넣을 때 dev 서버 재시작.
+- 마지막 세션: 사이트 M2 (12/20) 코드 완료. `npm run sync`(토큰 없으면 건너뜀·API 실패 시 기존 JSON 유지·private 제외와 잔여 데이터 삭제), 커밋 분류(`src/lib/commits.ts`), 상세 로그 블록, `npm run log`, 홈 히트맵, deploy.yml 스케줄. 빌드 경고 0. 첫 동기화 데이터(proofbook 커밋 7개, naeil-ai-jindan 78개, 달력 239회)는 로컬에서 gh 로그인 토큰을 환경변수로만 넘겨 만들어 커밋했다.
+- 다음 세션이 할 것: ① (사용자) `GH_READ_TOKEN` 만들기: GitHub → Settings → Developer settings → Fine-grained tokens → Generate. Repository access = "Public repositories (read-only)", 권한 추가 없음. 만든 값은 레포 Actions secret `GH_READ_TOKEN`에 직접 등록 ② 등록 뒤 Actions에서 deploy 수동 실행 → 로그에서 동기화 단계와 달력(GraphQL)이 fine-grained 토큰으로도 되는지 확인(미확인), 다음 21:00 UTC 스케줄 실행 확인
+- 막힌 것: 없음. 참고: ① 기여 달력은 GitHub 프로필 설정에 따라 비공개 기여가 숫자로만 포함된다. 현재 239회는 gh 토큰 기준이라 fine-grained 토큰으로는 값이 다를 수 있다. ② 히트맵·로그는 데이터가 없으면 조용히 비어 보인다(홈 활동 섹션 제목만 남음). ③ 커밋 접두어가 없는 레포(naeil-ai-jindan 78개)는 전부 '설정/환경'으로 분류돼 기본 보기에는 안 나온다(설계대로). ④ 임시 주소 서브도메인 변경은 사용자 진행 중 — 바뀐 주소를 tasks.md 3줄 위의 M1 항목에 반영할 것.
