@@ -1,0 +1,26 @@
+---
+import { LOG_LABEL } from '../lib/commits.ts';
+import { ymd } from '../lib/format';
+import type { LogItem } from '../lib/logs';
+
+interface Props {
+  items: LogItem[];
+  id?: string;
+}
+const { items, id } = Astro.props;
+---
+
+<ol class="log" id={id}>
+  {
+    items.map((it) => (
+      <li class="log-item" data-type={it.type}>
+        <span class="log-date">{ymd(it.date)}</span>
+        <span class="tag">{LOG_LABEL[it.type]}</span>
+        <span class="log-title">
+          {it.url ? <a href={it.url}>{it.title}</a> : it.title}
+          {it.detail && <span class="log-detail">{it.detail}</span>}
+        </span>
+      </li>
+    ))
+  }
+</ol>

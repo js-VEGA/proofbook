@@ -7,6 +7,9 @@ import EvidenceBadges from '../../components/EvidenceBadges.astro';
 import { KIND, STATUS } from '../../lib/labels';
 import { period } from '../../lib/format';
 import { splitSections } from '../../lib/sections';
+import { getLogs, DEFAULT_TYPES } from '../../lib/logs';
+import { LOG_LABEL } from '../../lib/commits.ts';
+import LogList from '../../components/LogList.astro';
 
 // getStaticPaths : 정적 사이트에서 "어떤 URL들을 만들지"를 빌드 때 미리 알려주는 함수. 프로젝트 1개 = 페이지 1개.
 export async function getStaticPaths() {
@@ -30,6 +33,11 @@ const hasLinks = papers.length + notes.length + children.length + (parent ? 1 : 
 
 // 마크다운 본문은 "## 계기 / 방법 / 배운 점 / 한계" 순서로 쓴다. 제목을 왼쪽 방주로 빼기 위해 ##마다 쪼갠다.
 const sections = splitSections(project.rendered?.html);
+
+// 작업 로그: 수동 마일스톤 + (public이고 repo가 있을 때만) 커밋. 기본 보기는 milestone·exp만.
+const logs = await getLogs(project.id, { isPublic, hasRepo: !!p.repo });
+const mainLogs = logs.filter((l) => DEFAULT_TYPES.includes(l.type));
+const typeCounts = [...new Set(logs.map((l) => l.type))].map((t) => [t, logs.filter((l) => l.type === t).length] as const);
 ---
 
 <Base title={p.title} description={p.summary}>
@@ -182,12 +190,49 @@ const sections = splitSections(project.rendered?.html);
       </div>
     </section>
 
-    <!-- 블록 8. 작업 로그: M2에서 GitHub 커밋과 마일스톤을 붙인다. 지금은 빈 상태. -->
+    <!-- 블록 8. 작업 로그: 기본은 마일스톤·실험만, "전체 커밋 보기"(<details>, JS 없이 열림)에서 전부 + 유형 필터(JS) -->
     <section class="sec" id="log">
       <h2 class="lbl">작업 로그</h2>
       <div class="body">
-        <p class="is-todo">아직 기록된 작업 로그가 없습니다.</p>
+        {mainLogs.length > 0 ? <LogList items={mainLogs} /> : <p class="is-todo">아직 기록된 마일스톤이 없습니다.</p>}
+        {
+          logs.length > mainLogs.length && (
+            <details class="log-all">
+              <summary>전체 커밋 보기 ({logs.length})</summary>
+              <div class="log-filter" id="log-filter" hidden>
+                <button type="button" class="chip" data-type="" aria-pressed="true">
+                  전체
+                </button>
+                {typeCounts.map(([t, n]) => (
+                  <button type="button" class="chip" data-type={t} aria-pressed="false">
+                    {LOG_LABEL[t]} {n}
+                  </button>
+                ))}
+              </div>
+              <LogList items={logs} id="log-full" />
+            </details>
+          )
+        }
       </div>
     </section>
   </article>
+  <script is:inline>
+    // 유형 필터: JS가 켜졌을 때만 버튼이 보이고, 눌린 유형의 로그만 남긴다.
+    (function () {
+      var bar = document.getElementById('log-filter');
+      if (!bar) return;
+      bar.hidden = false;
+      bar.addEventListener('click', function (e) {
+        var b = e.target.closest('button[data-type]');
+        if (!b) return;
+        var t = b.dataset.type;
+        bar.querySelectorAll('button').forEach(function (x) {
+          x.setAttribute('aria-pressed', x === b ? 'true' : 'false');
+        });
+        document.querySelectorAll('#log-full .log-item').forEach(function (li) {
+          li.hidden = !!t && li.dataset.type !== t;
+        });
+      });
+    })();
+  </script>
 </Base>
