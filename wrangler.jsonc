@@ -1,0 +1,10 @@
+{
+  // Cloudflare Workers static assets: Worker 코드 없이 dist/ 폴더만 올린다 (main 필드 없음).
+  // 결정 기록: docs/decisions/0005-hosting.md
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "proofbook",
+  "compatibility_date": "2026-12-20",
+  "assets": {
+    "directory": "./dist"
+  }
+}
