@@ -1,5 +1,35 @@
 [
   {
+    "sha": "ab2595363d4f6f46957b9643b039aff4dbcbaad8",
+    "date": "2026-12-20T02:48:21Z",
+    "url": "https://github.com/js-VEGA/proofbook/commit/ab2595363d4f6f46957b9643b039aff4dbcbaad8",
+    "message": "docs(tasks): 사이트 M2 진행 기록과 인계 갱신"
+  },
+  {
+    "sha": "8bdd764ab98c00ff0d0eeb855e2eff15b0efdd11",
+    "date": "2026-12-20T02:48:20Z",
+    "url": "https://github.com/js-VEGA/proofbook/commit/8bdd764ab98c00ff0d0eeb855e2eff15b0efdd11",
+    "message": "chore(deploy): 매일 동기화 스케줄과 데이터 커밋 단계 추가"
+  },
+  {
+    "sha": "ecda83a7e58834b0f1daabba5647aebcfb7243bc",
+    "date": "2026-12-20T02:48:20Z",
+    "url": "https://github.com/js-VEGA/proofbook/commit/ecda83a7e58834b0f1daabba5647aebcfb7243bc",
+    "message": "feat(home): GitHub 기여 히트맵 추가"
+  },
+  {
+    "sha": "074eeda4deb21f197a8a5cd303fc935efedd5d69",
+    "date": "2026-12-20T02:48:19Z",
+    "url": "https://github.com/js-VEGA/proofbook/commit/074eeda4deb21f197a8a5cd303fc935efedd5d69",
+    "message": "feat(logs): 작업 로그 블록과 수동 로그 CLI 추가"
+  },
+  {
+    "sha": "08ca247f914e04119d10f9b6e1ddd4247c0a8a81",
+    "date": "2026-12-20T02:48:18Z",
+    "url": "https://github.com/js-VEGA/proofbook/commit/08ca247f914e04119d10f9b6e1ddd4247c0a8a81",
+    "message": "feat(sync): GitHub 동기화 스크립트와 커밋 분류 추가"
+  },
+  {
     "sha": "793687fe5e290ed234a02110a8bb431a979ba41b",
     "date": "2026-12-20T01:40:59Z",
     "url": "https://github.com/js-VEGA/proofbook/commit/793687fe5e290ed234a02110a8bb431a979ba41b",
