@@ -1,5 +1,35 @@
 [
   {
+    "sha": "3fb79cf4bc1200329095005a4a1ea2108d66ac27",
+    "date": "2026-12-22T06:58:48Z",
+    "url": "https://github.com/js-VEGA/proofbook/commit/3fb79cf4bc1200329095005a4a1ea2108d66ac27",
+    "message": "feat(about): 이력 요약 추가"
+  },
+  {
+    "sha": "0b46fc1e2890d363dc8db576447ab75e69c970c2",
+    "date": "2026-12-22T06:58:48Z",
+    "url": "https://github.com/js-VEGA/proofbook/commit/0b46fc1e2890d363dc8db576447ab75e69c970c2",
+    "message": "feat(content): proofbook 프로젝트 본문 작성"
+  },
+  {
+    "sha": "a6c26829d6993a35cebb2c7e19726ac6e71362d7",
+    "date": "2026-12-22T06:58:48Z",
+    "url": "https://github.com/js-VEGA/proofbook/commit/a6c26829d6993a35cebb2c7e19726ac6e71362d7",
+    "message": "feat(content): 공모전 시드 2개 결과와 시작일 반영"
+  },
+  {
+    "sha": "10928be8ace887a651c09328b85343f831e2c803",
+    "date": "2026-12-22T06:58:48Z",
+    "url": "https://github.com/js-VEGA/proofbook/commit/10928be8ace887a651c09328b85343f831e2c803",
+    "message": "docs(tasks): 사이트 작업 목록과 현재 상태 문서 정리"
+  },
+  {
+    "sha": "e31f2af7c429662b71b4a6d1f18cc7d7d55fa2de",
+    "date": "2026-12-22T06:58:47Z",
+    "url": "https://github.com/js-VEGA/proofbook/commit/e31f2af7c429662b71b4a6d1f18cc7d7d55fa2de",
+    "message": "docs(plan): 사이트 설계 외 내용을 정리"
+  },
+  {
     "sha": "56bced162c9556ce23b41a9090a7d3a0bb9e9897",
     "date": "2026-12-20T03:46:05Z",
     "url": "https://github.com/js-VEGA/proofbook/commit/56bced162c9556ce23b41a9090a7d3a0bb9e9897",
