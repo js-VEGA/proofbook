@@ -1,140 +1,134 @@
 [
   {
-    "sha": "02b1f082f456f6a6f20cfe82c6818d06a0ba3f0a",
-    "date": "2026-12-22T07:21:14Z",
-    "url": "https://github.com/js-VEGA/proofbook/commit/02b1f082f456f6a6f20cfe82c6818d06a0ba3f0a",
-    "message": "docs(tasks): 인계 문구 정리"
-  },
-  {
-    "sha": "1de0037602dd3d8d4b04aa2db7a98f0801d48da2",
+    "sha": "7508bbb4cbf9edf36c11bd473c48ac4323777d4b",
     "date": "2026-12-22T07:13:18Z",
-    "url": "https://github.com/js-VEGA/proofbook/commit/1de0037602dd3d8d4b04aa2db7a98f0801d48da2",
+    "url": "https://github.com/js-VEGA/proofbook/commit/7508bbb4cbf9edf36c11bd473c48ac4323777d4b",
     "message": "fix(content): 해썹 공모전 시작일을 9월로 수정"
   },
   {
-    "sha": "3fb79cf4bc1200329095005a4a1ea2108d66ac27",
+    "sha": "2523b4595159852b114e5c2a788b1f11e9a08ee1",
     "date": "2026-12-22T06:58:48Z",
-    "url": "https://github.com/js-VEGA/proofbook/commit/3fb79cf4bc1200329095005a4a1ea2108d66ac27",
+    "url": "https://github.com/js-VEGA/proofbook/commit/2523b4595159852b114e5c2a788b1f11e9a08ee1",
     "message": "feat(about): 이력 요약 추가"
   },
   {
-    "sha": "0b46fc1e2890d363dc8db576447ab75e69c970c2",
+    "sha": "7010e7247d70626086ffa445ff1f1bbed875f1c0",
     "date": "2026-12-22T06:58:48Z",
-    "url": "https://github.com/js-VEGA/proofbook/commit/0b46fc1e2890d363dc8db576447ab75e69c970c2",
+    "url": "https://github.com/js-VEGA/proofbook/commit/7010e7247d70626086ffa445ff1f1bbed875f1c0",
     "message": "feat(content): proofbook 프로젝트 본문 작성"
   },
   {
-    "sha": "a6c26829d6993a35cebb2c7e19726ac6e71362d7",
+    "sha": "891323dc2db996ecad92c4e85983b0476f6b2ed2",
     "date": "2026-12-22T06:58:48Z",
-    "url": "https://github.com/js-VEGA/proofbook/commit/a6c26829d6993a35cebb2c7e19726ac6e71362d7",
+    "url": "https://github.com/js-VEGA/proofbook/commit/891323dc2db996ecad92c4e85983b0476f6b2ed2",
     "message": "feat(content): 공모전 시드 2개 결과와 시작일 반영"
   },
   {
-    "sha": "10928be8ace887a651c09328b85343f831e2c803",
+    "sha": "b20a5156c858b36b6a2a67af1fc9acc4179221c0",
     "date": "2026-12-22T06:58:48Z",
-    "url": "https://github.com/js-VEGA/proofbook/commit/10928be8ace887a651c09328b85343f831e2c803",
+    "url": "https://github.com/js-VEGA/proofbook/commit/b20a5156c858b36b6a2a67af1fc9acc4179221c0",
     "message": "docs(tasks): 사이트 작업 목록과 현재 상태 문서 정리"
   },
   {
-    "sha": "e31f2af7c429662b71b4a6d1f18cc7d7d55fa2de",
+    "sha": "192f2d45974228521a75be28cac6f01e2c714332",
     "date": "2026-12-22T06:58:47Z",
-    "url": "https://github.com/js-VEGA/proofbook/commit/e31f2af7c429662b71b4a6d1f18cc7d7d55fa2de",
+    "url": "https://github.com/js-VEGA/proofbook/commit/192f2d45974228521a75be28cac6f01e2c714332",
     "message": "docs(plan): 사이트 설계 외 내용을 정리"
   },
   {
-    "sha": "56bced162c9556ce23b41a9090a7d3a0bb9e9897",
+    "sha": "4f6f1e81bf9e35f7dad9cf63f6c61cdc787ac962",
     "date": "2026-12-20T03:46:05Z",
-    "url": "https://github.com/js-VEGA/proofbook/commit/56bced162c9556ce23b41a9090a7d3a0bb9e9897",
+    "url": "https://github.com/js-VEGA/proofbook/commit/4f6f1e81bf9e35f7dad9cf63f6c61cdc787ac962",
     "message": "docs(decisions): 디자인 톤 다운 결정 0006 추가"
   },
   {
-    "sha": "c367acf8942047bd6f52e1f62b3cf3f96aa72a6c",
+    "sha": "78d69c49e3a8c68d4783b79b3b4663a1e170c604",
     "date": "2026-12-20T03:46:04Z",
-    "url": "https://github.com/js-VEGA/proofbook/commit/c367acf8942047bd6f52e1f62b3cf3f96aa72a6c",
+    "url": "https://github.com/js-VEGA/proofbook/commit/78d69c49e3a8c68d4783b79b3b4663a1e170c604",
     "message": "refactor(ui): 형광펜·세리프·위첨자 제거"
   },
   {
-    "sha": "9457e073cb8e94d4dda375c4763fc20da43b7593",
+    "sha": "cd29eac58cefb4a51a9f7795e872fd41e3c9197b",
     "date": "2026-12-20T03:25:23Z",
-    "url": "https://github.com/js-VEGA/proofbook/commit/9457e073cb8e94d4dda375c4763fc20da43b7593",
+    "url": "https://github.com/js-VEGA/proofbook/commit/cd29eac58cefb4a51a9f7795e872fd41e3c9197b",
     "message": "docs(tasks): 임시 주소를 js-vega 서브도메인으로 갱신"
   },
   {
-    "sha": "bc9a06609a412f6ab69805fd234e45479a537896",
+    "sha": "0940a1e51bca40fcc17b64ff0cf6eb93821d36fb",
     "date": "2026-12-20T03:21:02Z",
-    "url": "https://github.com/js-VEGA/proofbook/commit/bc9a06609a412f6ab69805fd234e45479a537896",
+    "url": "https://github.com/js-VEGA/proofbook/commit/0940a1e51bca40fcc17b64ff0cf6eb93821d36fb",
     "message": "docs(tasks): M2 동기화 검증 결과와 인계 갱신"
   },
   {
-    "sha": "ab2595363d4f6f46957b9643b039aff4dbcbaad8",
+    "sha": "032b62af4411947621832cfb9e82ed228e0836b5",
     "date": "2026-12-20T02:48:21Z",
-    "url": "https://github.com/js-VEGA/proofbook/commit/ab2595363d4f6f46957b9643b039aff4dbcbaad8",
+    "url": "https://github.com/js-VEGA/proofbook/commit/032b62af4411947621832cfb9e82ed228e0836b5",
     "message": "docs(tasks): 사이트 M2 진행 기록과 인계 갱신"
   },
   {
-    "sha": "8bdd764ab98c00ff0d0eeb855e2eff15b0efdd11",
+    "sha": "2a027f558b018efd3e1307b6429e0a8cf312bf14",
     "date": "2026-12-20T02:48:20Z",
-    "url": "https://github.com/js-VEGA/proofbook/commit/8bdd764ab98c00ff0d0eeb855e2eff15b0efdd11",
+    "url": "https://github.com/js-VEGA/proofbook/commit/2a027f558b018efd3e1307b6429e0a8cf312bf14",
     "message": "chore(deploy): 매일 동기화 스케줄과 데이터 커밋 단계 추가"
   },
   {
-    "sha": "ecda83a7e58834b0f1daabba5647aebcfb7243bc",
+    "sha": "3b3d5185f46a03caf169c45d8e7789640de32701",
     "date": "2026-12-20T02:48:20Z",
-    "url": "https://github.com/js-VEGA/proofbook/commit/ecda83a7e58834b0f1daabba5647aebcfb7243bc",
+    "url": "https://github.com/js-VEGA/proofbook/commit/3b3d5185f46a03caf169c45d8e7789640de32701",
     "message": "feat(home): GitHub 기여 히트맵 추가"
   },
   {
-    "sha": "074eeda4deb21f197a8a5cd303fc935efedd5d69",
+    "sha": "8b6f9507e7579dbe26827e73991ef01643734495",
     "date": "2026-12-20T02:48:19Z",
-    "url": "https://github.com/js-VEGA/proofbook/commit/074eeda4deb21f197a8a5cd303fc935efedd5d69",
+    "url": "https://github.com/js-VEGA/proofbook/commit/8b6f9507e7579dbe26827e73991ef01643734495",
     "message": "feat(logs): 작업 로그 블록과 수동 로그 CLI 추가"
   },
   {
-    "sha": "08ca247f914e04119d10f9b6e1ddd4247c0a8a81",
+    "sha": "a314d2a812e4a21ec59bc7b315e529bde05b23b6",
     "date": "2026-12-20T02:48:18Z",
-    "url": "https://github.com/js-VEGA/proofbook/commit/08ca247f914e04119d10f9b6e1ddd4247c0a8a81",
+    "url": "https://github.com/js-VEGA/proofbook/commit/a314d2a812e4a21ec59bc7b315e529bde05b23b6",
     "message": "feat(sync): GitHub 동기화 스크립트와 커밋 분류 추가"
   },
   {
-    "sha": "793687fe5e290ed234a02110a8bb431a979ba41b",
+    "sha": "e064f515299ca14287236f20a98d773383204b58",
     "date": "2026-12-20T01:40:59Z",
-    "url": "https://github.com/js-VEGA/proofbook/commit/793687fe5e290ed234a02110a8bb431a979ba41b",
+    "url": "https://github.com/js-VEGA/proofbook/commit/e064f515299ca14287236f20a98d773383204b58",
     "message": "docs(tasks): M1 배포 완료와 인계 갱신"
   },
   {
-    "sha": "5cfd6566931c01312bf2bc353ae6680e59083d4f",
+    "sha": "ba9cf7193451d79142b641af4912206b09f2a89f",
     "date": "2026-12-20T01:18:24Z",
-    "url": "https://github.com/js-VEGA/proofbook/commit/5cfd6566931c01312bf2bc353ae6680e59083d4f",
+    "url": "https://github.com/js-VEGA/proofbook/commit/ba9cf7193451d79142b641af4912206b09f2a89f",
     "message": "docs(tasks): 세션 1~3 진행 기록과 인계 갱신"
   },
   {
-    "sha": "0ad9525fbd8ffdf73d7fc1964c13573ce60b8c83",
+    "sha": "f37d8f19bfff8023a25818f7e6b6ec0b90a62735",
     "date": "2026-12-20T01:18:23Z",
-    "url": "https://github.com/js-VEGA/proofbook/commit/0ad9525fbd8ffdf73d7fc1964c13573ce60b8c83",
+    "url": "https://github.com/js-VEGA/proofbook/commit/f37d8f19bfff8023a25818f7e6b6ec0b90a62735",
     "message": "chore(deploy): Cloudflare 배포 설정과 워크플로 추가"
   },
   {
-    "sha": "ece492c0e27e7e89f69cf7563be7bb319636e17d",
+    "sha": "1641887e1131e9574a8315ba77b826ae67979de4",
     "date": "2026-12-20T01:18:23Z",
-    "url": "https://github.com/js-VEGA/proofbook/commit/ece492c0e27e7e89f69cf7563be7bb319636e17d",
+    "url": "https://github.com/js-VEGA/proofbook/commit/1641887e1131e9574a8315ba77b826ae67979de4",
     "message": "feat(site): 각주 디자인의 목록·상세·소개 페이지"
   },
   {
-    "sha": "3f0206b4d08f777053ca192cf6274ac6d551e9f5",
+    "sha": "808058a93ac652f7a07359f34d4cea4bd891b343",
     "date": "2026-12-20T01:18:23Z",
-    "url": "https://github.com/js-VEGA/proofbook/commit/3f0206b4d08f777053ca192cf6274ac6d551e9f5",
+    "url": "https://github.com/js-VEGA/proofbook/commit/808058a93ac652f7a07359f34d4cea4bd891b343",
     "message": "feat(content): 콘텐츠 스키마와 시드 프로젝트 3개 추가"
   },
   {
-    "sha": "5c369e37bfe6b09ce870fc682035e1313c4b16d0",
+    "sha": "df0d69a2c286541fd9d7d88cb8213506685edf48",
     "date": "2026-12-20T01:18:22Z",
-    "url": "https://github.com/js-VEGA/proofbook/commit/5c369e37bfe6b09ce870fc682035e1313c4b16d0",
+    "url": "https://github.com/js-VEGA/proofbook/commit/df0d69a2c286541fd9d7d88cb8213506685edf48",
     "message": "chore(scaffold): Astro 정적 사이트 뼈대 생성"
   },
   {
-    "sha": "0101022e58e6b326ec39bc2576a0646260aa6ede",
+    "sha": "2deb0298209a433a76f1416fe746fca0d61e3a76",
     "date": "2026-12-20T01:18:22Z",
-    "url": "https://github.com/js-VEGA/proofbook/commit/0101022e58e6b326ec39bc2576a0646260aa6ede",
+    "url": "https://github.com/js-VEGA/proofbook/commit/2deb0298209a433a76f1416fe746fca0d61e3a76",
     "message": "docs: 설계 문서와 작업 규칙 추가"
   }
 ]
