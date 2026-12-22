@@ -1,5 +1,11 @@
 [
   {
+    "sha": "1de0037602dd3d8d4b04aa2db7a98f0801d48da2",
+    "date": "2026-12-22T07:13:18Z",
+    "url": "https://github.com/js-VEGA/proofbook/commit/1de0037602dd3d8d4b04aa2db7a98f0801d48da2",
+    "message": "fix(content): 해썹 공모전 시작일을 9월로 수정"
+  },
+  {
     "sha": "3fb79cf4bc1200329095005a4a1ea2108d66ac27",
     "date": "2026-12-22T06:58:48Z",
     "url": "https://github.com/js-VEGA/proofbook/commit/3fb79cf4bc1200329095005a4a1ea2108d66ac27",
