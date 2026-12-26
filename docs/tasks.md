@@ -49,10 +49,10 @@
 - [x] 홈 히트맵
 
 ## 사이트 M3 · 논문
-- [ ] `/papers` 목록·상세 (plan.md 11장 노트 템플릿 렌더링)
+- [x] `/papers` 목록·상세 (plan.md 11장 노트 템플릿 렌더링), 상단 메뉴 "논문", 프로젝트의 "기반 논문" → `/papers/[slug]/`
 - [ ] `/lineage` (`builds_on`, `extends`로 논문·프로젝트 그래프)
 - [ ] `npm run new -- project|paper <slug>`
-- [~] 논문 노트 2편과 관련 프로젝트가 서로 링크되는지 확인 — 1편(`grinsztajn-2022`)과 W1 프로젝트(`tabular-trees-vs-dl`) 추가. 노트 본문은 `/papers`가 생겨야 화면에 나온다
+- [~] 논문 노트 2편과 관련 프로젝트가 서로 링크되는지 확인 — 1편(`grinsztajn-2022`)과 W1 프로젝트(`tabular-trees-vs-dl`) 서로 링크 확인. 2편째 노트가 생기면 완료
 
 ## 사이트 M4 · 이관
 - [ ] devdiary v1 글 이관 (plan.md 3장 절차), v1 호스팅 위치와 URL 패턴은 임진성이 알려줌
@@ -61,6 +61,6 @@
 - [ ] jslog.xyz DNS 전환: 리다이렉트 3개를 무작위로 확인한 뒤 임진성 승인을 받고 진행
 
 ## 인계 (세션이 끝날 때 갱신)
-- 마지막 세션: W1 프로젝트 `tabular-trees-vs-dl`과 논문 노트 `grinsztajn-2022` 추가. headline·결과표·재현 명령·그림은 그 레포 README와 같은 값이라 한쪽만 바꾸지 않는다.
-- 다음 세션이 할 것: ① 시드 2개의 stack·본문, `/about` 연락처·이력서, `events.yaml` 날짜 값 받아 반영 ② 첫 스케줄 실행 결과 확인 ③ M3(`/papers`에서 위 논문 노트부터 렌더링).
+- 마지막 세션: M3 중 `/papers` 목록·상세 구현. "내 재현 결과"는 연결 프로젝트의 headline을 그대로 가져오므로 논문 노트에 따로 적지 않는다. 새 분야를 스키마에 더하면 `src/lib/labels.ts`의 `AREA`에도 라벨을 넣는다.
+- 다음 세션이 할 것: ① 시드 2개의 stack·본문, `/about` 연락처·이력서, `events.yaml` 날짜 값 받아 반영 ② 첫 스케줄 실행 결과 확인 ③ M3 나머지(`/lineage`, `npm run new`, 논문 노트 2편째).
 - 막힌 것: 위 ①의 값. 참고: 새 커밋이 생기면 봇 데이터 커밋이 main 앞에 끼므로 push 전에 `git pull --rebase`를 먼저 할 것.
