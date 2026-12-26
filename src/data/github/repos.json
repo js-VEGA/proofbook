@@ -12,7 +12,15 @@
     "url": "https://github.com/js-VEGA/proofbook",
     "stars": 0,
     "language": "TypeScript",
-    "pushedAt": "2026-12-25T00:57:58Z",
+    "pushedAt": "2026-12-26T10:34:26Z",
+    "archived": false
+  },
+  "tabular-trees-vs-dl": {
+    "repo": "js-VEGA/tabular-trees-vs-dl",
+    "url": "https://github.com/js-VEGA/tabular-trees-vs-dl",
+    "stars": 0,
+    "language": "Python",
+    "pushedAt": "2026-12-26T09:56:03Z",
     "archived": false
   }
 }

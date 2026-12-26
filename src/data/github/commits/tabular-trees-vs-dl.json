@@ -1,0 +1,188 @@
+[
+  {
+    "sha": "96c60b37c8cb1c21814a2d84121aba2e5a46bc54",
+    "date": "2026-12-26T09:56:00Z",
+    "url": "https://github.com/js-VEGA/tabular-trees-vs-dl/commit/96c60b37c8cb1c21814a2d84121aba2e5a46bc54",
+    "message": "docs: 계획에 MLP 작성자 변경 기록 추가"
+  },
+  {
+    "sha": "57d35dbc790ad58dbf0d8a1bc432b410cc16cf2a",
+    "date": "2026-12-26T09:54:58Z",
+    "url": "https://github.com/js-VEGA/tabular-trees-vs-dl/commit/57d35dbc790ad58dbf0d8a1bc432b410cc16cf2a",
+    "message": "docs: README와 MLP 주석의 작성자 표기 정정"
+  },
+  {
+    "sha": "4ce10e144f8e7bec91506170657ee1554fdd2425",
+    "date": "2026-12-26T09:41:48Z",
+    "url": "https://github.com/js-VEGA/tabular-trees-vs-dl/commit/4ce10e144f8e7bec91506170657ee1554fdd2425",
+    "message": "docs: 0002 전처리 정정 기록과 README 한계에 논문 조건 추가"
+  },
+  {
+    "sha": "7b8f0dc95205af9a92af3bb66b1d0bf2c4ebc1d2",
+    "date": "2026-12-26T09:32:17Z",
+    "url": "https://github.com/js-VEGA/tabular-trees-vs-dl/commit/7b8f0dc95205af9a92af3bb66b1d0bf2c4ebc1d2",
+    "message": "docs: README 작성, 기본 조건 재현 실패와 회전 방향 재현"
+  },
+  {
+    "sha": "106fb45887d655043c0fa160b3c5562669ed3056",
+    "date": "2026-12-26T09:32:17Z",
+    "url": "https://github.com/js-VEGA/tabular-trees-vs-dl/commit/106fb45887d655043c0fa160b3c5562669ed3056",
+    "message": "feat: 집계 CSV로 README 대표 그림을 그리는 코드 추가"
+  },
+  {
+    "sha": "034b5aa74973290e12d3fd492cf115fcdacf84d1",
+    "date": "2026-12-26T01:37:59Z",
+    "url": "https://github.com/js-VEGA/tabular-trees-vs-dl/commit/034b5aa74973290e12d3fd492cf115fcdacf84d1",
+    "message": "docs: 0002에 재현 확장 결과와 판정, 집계 표 추가"
+  },
+  {
+    "sha": "4f2267d62be49bf5125ef815d0a416afae1c950a",
+    "date": "2026-12-26T01:28:30Z",
+    "url": "https://github.com/js-VEGA/tabular-trees-vs-dl/commit/4f2267d62be49bf5125ef815d0a416afae1c950a",
+    "message": "exp: 신경망 400회 결과와 T4 시간 측정, 집계 전에 저장"
+  },
+  {
+    "sha": "fbc85920f352982a29fe6d044c1de6ee44a2459f",
+    "date": "2026-12-24T10:40:35Z",
+    "url": "https://github.com/js-VEGA/tabular-trees-vs-dl/commit/fbc85920f352982a29fe6d044c1de6ee44a2459f",
+    "message": "exp: 트리 400회 결과, 신경망 결과를 보기 전에 저장"
+  },
+  {
+    "sha": "9539e748edeaa1d4329542070a889a45e779c039",
+    "date": "2026-12-24T08:49:13Z",
+    "url": "https://github.com/js-VEGA/tabular-trees-vs-dl/commit/9539e748edeaa1d4329542070a889a45e779c039",
+    "message": "feat: T4 본 실행용 Colab 노트북 추가"
+  },
+  {
+    "sha": "88eba967b1148a97647522990d4b035420ee5885",
+    "date": "2026-12-24T08:49:12Z",
+    "url": "https://github.com/js-VEGA/tabular-trees-vs-dl/commit/88eba967b1148a97647522990d4b035420ee5885",
+    "message": "docs: 0002에 T4 시간 측정 결과와 본 실행 승인 기록"
+  },
+  {
+    "sha": "4bd00b7b01a2985f0b8f5f748ec6fba0bd8965f2",
+    "date": "2026-12-24T07:18:30Z",
+    "url": "https://github.com/js-VEGA/tabular-trees-vs-dl/commit/4bd00b7b01a2985f0b8f5f748ec6fba0bd8965f2",
+    "message": "feat: T4 시간 측정용 Colab 노트북 추가"
+  },
+  {
+    "sha": "a432bee413bd0e4ebba9451455b95dee27c4ceab",
+    "date": "2026-12-24T07:17:45Z",
+    "url": "https://github.com/js-VEGA/tabular-trees-vs-dl/commit/a432bee413bd0e4ebba9451455b95dee27c4ceab",
+    "message": "feat: PC와 Colab의 데이터 분할이 같은지 확인하는 작업 추가"
+  },
+  {
+    "sha": "a86b4bcfd03e9ca626f9059cc630d8286fd0df6b",
+    "date": "2026-12-24T07:14:11Z",
+    "url": "https://github.com/js-VEGA/tabular-trees-vs-dl/commit/a86b4bcfd03e9ca626f9059cc630d8286fd0df6b",
+    "message": "feat: 재현 확장의 학습, 저장, 집계 코드 추가"
+  },
+  {
+    "sha": "3462310ba2b7dfe1a05d2ecc1e2346dc40e7434f",
+    "date": "2026-12-24T07:14:11Z",
+    "url": "https://github.com/js-VEGA/tabular-trees-vs-dl/commit/3462310ba2b7dfe1a05d2ecc1e2346dc40e7434f",
+    "message": "feat: FT-Transformer 초기화를 원본에 맞추고 residual dropout 추가"
+  },
+  {
+    "sha": "b2cdadc4ec8cf9b13c6d44291a99ae3312029f51",
+    "date": "2026-12-24T07:02:10Z",
+    "url": "https://github.com/js-VEGA/tabular-trees-vs-dl/commit/b2cdadc4ec8cf9b13c6d44291a99ae3312029f51",
+    "message": "docs: 0002에 탐색 공간과 학습 설정 추가, 300 epoch로 변경"
+  },
+  {
+    "sha": "b88846088c9b7d1bdacec0f49e0cb36f2424fb7e",
+    "date": "2026-12-24T06:55:04Z",
+    "url": "https://github.com/js-VEGA/tabular-trees-vs-dl/commit/b88846088c9b7d1bdacec0f49e0cb36f2424fb7e",
+    "message": "docs: 0002에 FT-Transformer 작성 분담 기록"
+  },
+  {
+    "sha": "93037b259dc151df1cf131d3490bf13711ba2872",
+    "date": "2026-12-24T06:55:04Z",
+    "url": "https://github.com/js-VEGA/tabular-trees-vs-dl/commit/93037b259dc151df1cf131d3490bf13711ba2872",
+    "message": "feat: FeatureTokenizer와 MultiheadAttention 구현"
+  },
+  {
+    "sha": "95d424a29c909f7fba1f0ee9a44f776454003638",
+    "date": "2026-12-23T09:22:11Z",
+    "url": "https://github.com/js-VEGA/tabular-trees-vs-dl/commit/95d424a29c909f7fba1f0ee9a44f776454003638",
+    "message": "feat: FT-Transformer 뼈대와 테스트 추가 (테스트 9개 아직 실패)"
+  },
+  {
+    "sha": "1583af023357fbbba85b4d252efccfb48ad15011",
+    "date": "2026-12-23T09:22:11Z",
+    "url": "https://github.com/js-VEGA/tabular-trees-vs-dl/commit/1583af023357fbbba85b4d252efccfb48ad15011",
+    "message": "exp: 지역 평가의 원점 월별 Spearman 상관 추가"
+  },
+  {
+    "sha": "63fa15f66d5ec7c348808440c5e5098b83e4afb4",
+    "date": "2026-12-23T09:04:27Z",
+    "url": "https://github.com/js-VEGA/tabular-trees-vs-dl/commit/63fa15f66d5ec7c348808440c5e5098b83e4afb4",
+    "message": "docs: B 결과 기록과 A 복귀, 실행 조건 결정 0002"
+  },
+  {
+    "sha": "1802abafee58c3121917090891e02bb26dd691d1",
+    "date": "2026-12-23T09:04:27Z",
+    "url": "https://github.com/js-VEGA/tabular-trees-vs-dl/commit/1802abafee58c3121917090891e02bb26dd691d1",
+    "message": "exp: 결과를 본 뒤 추가한 진단과 결과 저장"
+  },
+  {
+    "sha": "ef41f4874c7f389c244d4278367032d3f9dea5c4",
+    "date": "2026-12-23T08:06:23Z",
+    "url": "https://github.com/js-VEGA/tabular-trees-vs-dl/commit/ef41f4874c7f389c244d4278367032d3f9dea5c4",
+    "message": "exp: 세 모델 비교 결과 저장"
+  },
+  {
+    "sha": "27b5c0af3e95e745f435be7f70c5802a936d133e",
+    "date": "2026-12-23T08:06:22Z",
+    "url": "https://github.com/js-VEGA/tabular-trees-vs-dl/commit/27b5c0af3e95e745f435be7f70c5802a936d133e",
+    "message": "feat: 세 모델 비교 실행 코드 추가"
+  },
+  {
+    "sha": "61454c4452a1f7118efbe5618261a0e029144d00",
+    "date": "2026-12-22T12:06:07Z",
+    "url": "https://github.com/js-VEGA/tabular-trees-vs-dl/commit/61454c4452a1f7118efbe5618261a0e029144d00",
+    "message": "feat: MLP 모델 구현 (__init__, forward)"
+  },
+  {
+    "sha": "f2cbf9110f47f1af359c5f71745cbf5cddad116b",
+    "date": "2026-12-22T11:39:32Z",
+    "url": "https://github.com/js-VEGA/tabular-trees-vs-dl/commit/f2cbf9110f47f1af359c5f71745cbf5cddad116b",
+    "message": "exp: LightGBM 누수 2x2 결과 저장"
+  },
+  {
+    "sha": "4a2bb40b8d4f037723b2b5ca898afb438f4e2998",
+    "date": "2026-12-22T11:39:32Z",
+    "url": "https://github.com/js-VEGA/tabular-trees-vs-dl/commit/4a2bb40b8d4f037723b2b5ca898afb438f4e2998",
+    "message": "feat: LightGBM 누수 2x2 실행 코드 추가"
+  },
+  {
+    "sha": "fd504750650db0eaaeccf8c27cadc48e38f11eca",
+    "date": "2026-12-22T08:25:01Z",
+    "url": "https://github.com/js-VEGA/tabular-trees-vs-dl/commit/fd504750650db0eaaeccf8c27cadc48e38f11eca",
+    "message": "feat: baseline, 튜닝, 부트스트랩, MLP 학습 루프와 빈 MLP 뼈대 추가"
+  },
+  {
+    "sha": "2347f8f228b56e7b611794847079a6071c97f172",
+    "date": "2026-12-22T08:22:39Z",
+    "url": "https://github.com/js-VEGA/tabular-trees-vs-dl/commit/2347f8f228b56e7b611794847079a6071c97f172",
+    "message": "docs: 누수 2x2 비교 규칙 사전 기록, 계획을 (b) 범위에 맞춤"
+  },
+  {
+    "sha": "44266cb36a673331fd313e770f840d44c2aeac17",
+    "date": "2026-12-22T08:01:00Z",
+    "url": "https://github.com/js-VEGA/tabular-trees-vs-dl/commit/44266cb36a673331fd313e770f840d44c2aeac17",
+    "message": "feat: 패널 로딩과 라벨 겹침 없는 분할 코드 추가"
+  },
+  {
+    "sha": "7cf4c719683ed3a0942f0851a1659d01ac872f71",
+    "date": "2026-12-22T08:00:35Z",
+    "url": "https://github.com/js-VEGA/tabular-trees-vs-dl/commit/7cf4c719683ed3a0942f0851a1659d01ac872f71",
+    "message": "docs: 범위를 관광 데이터 적용으로 확정, 판정 규칙 사전 기록"
+  },
+  {
+    "sha": "f940e0699eea4bbb46e60b04a648a5b871e85731",
+    "date": "2026-12-22T08:00:35Z",
+    "url": "https://github.com/js-VEGA/tabular-trees-vs-dl/commit/f940e0699eea4bbb46e60b04a648a5b871e85731",
+    "message": "chore: 저장소 초기화와 작은 재현 참고 코드 추가"
+  }
+]

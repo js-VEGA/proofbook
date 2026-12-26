@@ -1,5 +1,23 @@
 [
   {
+    "sha": "37a7498d26f74ee91ad62ec756e5bc352f74d28e",
+    "date": "2026-12-26T10:34:23Z",
+    "url": "https://github.com/js-VEGA/proofbook/commit/37a7498d26f74ee91ad62ec756e5bc352f74d28e",
+    "message": "fix(content): W1 결과표 값을 줄이고 논문 노트 표현 수정"
+  },
+  {
+    "sha": "9c3775eddd70c6c3eef1dda5f2a59e2c711e0b18",
+    "date": "2026-12-26T10:21:05Z",
+    "url": "https://github.com/js-VEGA/proofbook/commit/9c3775eddd70c6c3eef1dda5f2a59e2c711e0b18",
+    "message": "docs(tasks): W1 콘텐츠 추가 반영과 인계 갱신"
+  },
+  {
+    "sha": "005d204233a7f412c6147c480ef8dd9a2ec8874e",
+    "date": "2026-12-26T10:21:05Z",
+    "url": "https://github.com/js-VEGA/proofbook/commit/005d204233a7f412c6147c480ef8dd9a2ec8874e",
+    "message": "feat(content): W1 트리 vs 딥러닝 재현과 논문 노트 추가"
+  },
+  {
     "sha": "7508bbb4cbf9edf36c11bd473c48ac4323777d4b",
     "date": "2026-12-22T07:13:18Z",
     "url": "https://github.com/js-VEGA/proofbook/commit/7508bbb4cbf9edf36c11bd473c48ac4323777d4b",
