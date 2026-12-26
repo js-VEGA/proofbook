@@ -5,3 +5,13 @@ export const STATUS = { planned: '예정', active: '진행 중', done: '완료',
 
 export type Kind = keyof typeof KIND; // keyof typeof : 객체의 키들을 합쳐 'paper' | 'course' | ... 타입으로 만든다
 export type Status = keyof typeof STATUS;
+// 논문 분야. 키는 content.config.ts의 papers.area와 같아야 한다 (빠지면 astro check가 타입 오류로 잡는다)
+export const AREA = {
+  foundation: '파운데이션',
+  nlp: 'NLP',
+  cv: '컴퓨터 비전',
+  multimodal: '멀티모달',
+  xai: 'XAI',
+  efficiency: '효율화',
+  tabular: '정형 데이터',
+} as const;
