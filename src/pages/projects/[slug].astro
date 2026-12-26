@@ -156,7 +156,7 @@ const typeCounts = [...new Set(logs.map((l) => l.type))].map((t) => [t, logs.fil
                 <li>
                   <span class="kind">기반 논문</span>
                   <span>
-                    <a href={n.data.url}>{n.data.title}</a> ({n.data.venue})
+                    <a href={`/papers/${n.id}/`}>{n.data.title}</a> ({n.data.venue})
                   </span>
                 </li>
               ))}
