@@ -10,12 +10,12 @@ week: W1
 term: 2026-winter
 headline: "회전 전 데이터에서 트리가 FT-Transformer보다 낫다는 결과는 재현하지 못했다(5개 중 1개, 평균 차이 -0.0024). 무작위로 회전하면 트리가 더 많이 떨어지는 방향은 재현했다(5개 중 4개, 하락 차이 평균 +0.0240)."
 results:
-  - metric: "1. 회전 전: 트리 - FT-Transformer (test accuracy)"
-    value: "0 이상인 데이터 1/5, 평균 -0.0024"
+  - metric: "1. 회전 전 test accuracy: 트리 - FT-Transformer (0 이상인 데이터 수, 평균)"
+    value: "1/5, -0.0024"
     baseline: "기준: 4/5 이상이고 평균 > 0"
     note: 재현하지 못함
-  - metric: "2. 회전 후 하락: 트리 - FT-Transformer (test accuracy)"
-    value: "0보다 큰 데이터 4/5, 평균 +0.0240"
+  - metric: "2. 회전 후 test accuracy 하락: 트리 - FT-Transformer (0보다 큰 데이터 수, 평균)"
+    value: "4/5, +0.0240"
     baseline: "기준: 4/5 이상이고 평균 > 0"
     note: 트리가 회전에 더 약한 방향 재현
   - { metric: "트리, 데이터 5개 평균 (회전 전 → 회전 후)", value: "0.8680 → 0.8174", baseline: "하락 0.0506" }

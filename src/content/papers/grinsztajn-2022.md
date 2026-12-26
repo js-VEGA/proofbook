@@ -48,4 +48,4 @@ builds_on: []
 
 ## 다음에 읽을 것
 - Attention Is All You Need (Vaswani et al., 2017)
-- Revisiting Deep Learning Models for Tabular Data (Gorishniy et al., 2021): FT-Transformer 원 논문. 구현만 해 보고 아직 읽지 않았다.
+- Revisiting Deep Learning Models for Tabular Data (Gorishniy et al., 2021): FT-Transformer 원 논문. 재현에 썼지만 아직 읽지 않았다.
