@@ -8,6 +8,7 @@ const papers = await getPapers();
 // flatMap : 각 원소를 배열로 바꾼 뒤 한 겹으로 이어 붙인다. Set : 중복 없는 집합 (C++ std::unordered_set)
 const used = new Set<string>(papers.flatMap((p) => p.data.area));
 const areas = Object.entries(AREA).filter(([v]) => used.has(v));
+const showFilter = papers.length > 1 && areas.length > 1; // 고를 것이 없으면 필터를 만들지 않는다
 ---
 
 <Base title="논문" description="읽은 논문의 노트 목록. 주차 순이고 분야로 거를 수 있습니다.">
@@ -15,13 +16,23 @@ const areas = Object.entries(AREA).filter(([v]) => used.has(v));
   <p class="lede">읽은 논문의 노트를 주차 순으로 모았습니다. 직접 재현 실험을 한 논문에는 "재현 실험"을 붙였습니다.</p>
 
   <!-- 필터는 JS가 켜졌을 때만 보인다. JS가 꺼지면 필터 없이 전체 목록만 나온다. -->
-  <div class="filters" id="filters" hidden>
-    <div class="filter-row">
-      <span class="name">분야</span>
-      <a href="?" data-value="">전체</a>
-      {areas.map(([v, label]) => <a href={`?area=${v}`} data-value={v}>{label}</a>)}
-    </div>
-  </div>
+  {
+    showFilter && (
+      <div class="filters" id="filters" hidden>
+        <div class="filter-row">
+          <span class="name">분야</span>
+          <a href="?" data-value="">
+            전체
+          </a>
+          {areas.map(([v, label]) => (
+            <a href={`?area=${v}`} data-value={v}>
+              {label}
+            </a>
+          ))}
+        </div>
+      </div>
+    )
+  }
 
   <p class="count" aria-live="polite"><span id="count">{papers.length}편</span></p>
 
@@ -30,16 +41,12 @@ const areas = Object.entries(AREA).filter(([v]) => used.has(v));
     {
       papers.map(({ id, data: p }) => (
         <li class="card" data-card data-area={p.area.join(' ')}>
-          <p class="card-meta">
-            <span class="period">{p.week ? `${p.week} · ${venueYear(p)}` : venueYear(p)}</span>
-            {p.reproduced && <span class="tag" data-reproduced>재현 실험</span>}
-          </p>
-          <h3 class="card-title"><a href={`/papers/${id}/`}>{p.title}</a></h3>
-          <p class="card-meta">
-            {p.area.map((a) => (
-              <span class="tag">{AREA[a]}</span>
-            ))}
-          </p>
+          <div class="card-head">
+            <h3 class="card-title">
+              <a href={`/papers/${id}/`}>{p.title}</a>
+            </h3>
+            <p class="card-meta">{[p.week, venueYear(p), ...p.area.map((a) => AREA[a]), p.reproduced && '재현 실험'].filter(Boolean).join(' · ')}</p>
+          </div>
         </li>
       ))
     }
@@ -61,6 +68,7 @@ const areas = Object.entries(AREA).filter(([v]) => used.has(v));
       document.getElementById('count').textContent = shown + '편';
       document.getElementById('empty').hidden = shown !== 0;
       var bar = document.getElementById('filters');
+      if (!bar) return; // 논문이 1편이거나 분야가 1개면 필터가 없다
       bar.hidden = false;
       bar.querySelectorAll('a[data-value]').forEach(function (a) {
         if (a.dataset.value === area) a.setAttribute('aria-current', 'true');

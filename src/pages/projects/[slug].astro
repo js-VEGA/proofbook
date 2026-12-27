@@ -5,7 +5,7 @@ import type { CollectionEntry } from 'astro:content';
 import Base from '../../layouts/Base.astro';
 import EvidenceBadges from '../../components/EvidenceBadges.astro';
 import { KIND, STATUS } from '../../lib/labels';
-import { period } from '../../lib/format';
+import { periodBesideStatus } from '../../lib/format';
 import { splitSections } from '../../lib/sections';
 import { getLogs, DEFAULT_TYPES } from '../../lib/logs';
 import { LOG_LABEL } from '../../lib/commits.ts';
@@ -57,10 +57,10 @@ const missing = [
     <a class="back" href="/projects/">← 프로젝트 목록</a>
     <header class="doc-head">
       <dl class="meta">
-        <div><dt>유형</dt><dd><span class="tag">{KIND[p.kind]}</span></dd></div>
-        <div><dt>상태</dt><dd><span class="tag" data-status={p.status}>{STATUS[p.status]}</span></dd></div>
-        <div><dt>기간</dt><dd class="period">{period(p.start, p.end, p.status)}</dd></div>
-        {p.week && <div><dt>주차</dt><dd class="period">{p.week}</dd></div>}
+        <div><dt>유형</dt><dd>{KIND[p.kind]}</dd></div>
+        <div><dt>상태</dt><dd>{STATUS[p.status]}</dd></div>
+        <div><dt>기간</dt><dd>{periodBesideStatus(p.start, p.end, p.status)}</dd></div>
+        {p.week && <div><dt>주차</dt><dd>{p.week}</dd></div>}
         {p.award && <div><dt>수상</dt><dd>{p.award}</dd></div>}
         {!isPublic && <div><dt>공개</dt><dd>비공개 프로젝트</dd></div>}
       </dl>
@@ -68,6 +68,7 @@ const missing = [
         <h1>{p.title}</h1>
         <p class="sum">{p.summary}</p>
         <EvidenceBadges project={p} links />
+        <p class="cites-help">채운 점은 있는 것, 빈 점은 아직 없는 것입니다.</p>
         {
           (p.demo || (isPublic && p.repo)) && (
             <ul class="links">
@@ -84,6 +85,7 @@ const missing = [
             </ul>
           )
         }
+        {p.stack.length > 0 && <p class="stack">기술: {p.stack.join(', ')}</p>}
       </div>
     </header>
 

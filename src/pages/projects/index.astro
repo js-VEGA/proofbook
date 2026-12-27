@@ -5,9 +5,9 @@ import { getProjects } from '../../lib/projects';
 import { KIND, STATUS } from '../../lib/labels';
 
 const projects = await getProjects();
-// Object.entries : { a: 1 } → [['a', 1]]. 필터 버튼을 라벨 사전에서 그대로 만든다.
-const kinds = Object.entries(KIND);
-const statuses = Object.entries(STATUS);
+// Object.entries : { a: 1 } → [['a', 1]]. 필터는 라벨 사전 순서대로, 프로젝트가 하나라도 있는 값만 만든다.
+const kinds = Object.entries(KIND).filter(([v]) => projects.some((p) => p.data.kind === v));
+const statuses = Object.entries(STATUS).filter(([v]) => projects.some((p) => p.data.status === v));
 ---
 
 <Base title="프로젝트" description="논문 재현, 공모전, 수업, 개인 프로젝트 목록. 유형과 상태로 거를 수 있습니다.">

@@ -15,7 +15,7 @@ const { items, id } = Astro.props;
     items.map((it) => (
       <li class="log-item" data-type={it.type}>
         <span class="log-date">{ymd(it.date)}</span>
-        <span class="tag">{LOG_LABEL[it.type]}</span>
+        <span class="log-type">{LOG_LABEL[it.type]}</span>
         <span class="log-title">
           {it.url ? <a href={it.url}>{it.title}</a> : it.title}
           {it.detail && <span class="log-detail">{it.detail}</span>}

@@ -1,8 +1,8 @@
 ---
 import type { CollectionEntry } from 'astro:content';
-import EvidenceBadges from './EvidenceBadges.astro';
 import { KIND, STATUS } from '../lib/labels';
-import { period } from '../lib/format';
+import { evidenceOf } from '../lib/evidence';
+import { periodBesideStatus } from '../lib/format';
 
 interface Props {
   project: CollectionEntry<'projects'>;
@@ -10,17 +10,14 @@ interface Props {
 const { project } = Astro.props;
 // project.id : 파일 이름(확장자 뺀 것)이 곧 slug. data : 프런트매터.
 const { id, data: p } = project;
+const has = evidenceOf(p).filter((e) => e.on).map((e) => e.label);
 ---
 
-<!-- 카드 5행 순서는 plan.md 5장 그대로: 제목·유형·상태·기간 / 한 줄 설명 / headline / 증거 / 기술 태그 -->
+<!-- 카드 순서는 plan.md 5장 그대로: 제목 / 유형·상태·기간 / 한 줄 설명 / headline / 확인할 수 있는 것 -->
 <li class="card" data-card data-kind={p.kind} data-status={p.status}>
   <div class="card-head">
     <h3 class="card-title"><a href={`/projects/${id}/`}>{p.title}</a></h3>
-    <p class="card-meta">
-      <span class="tag">{KIND[p.kind]}</span>
-      <span class="tag" data-status={p.status}>{STATUS[p.status]}</span>
-      <span class="period">{period(p.start, p.end, p.status)}</span>
-    </p>
+    <p class="card-meta">{KIND[p.kind]} · {STATUS[p.status]} · {periodBesideStatus(p.start, p.end, p.status)}</p>
   </div>
   <p class="card-sum">{p.summary}</p>
   {
@@ -30,14 +27,5 @@ const { id, data: p } = project;
       <p class="claim is-empty">결과 대기 중</p>
     )
   }
-  <EvidenceBadges project={p} />
-  {
-    p.stack.length > 0 && (
-      <ul class="stack" aria-label="기술">
-        {p.stack.slice(0, 4).map((s) => (
-          <li>{s}</li>
-        ))}
-      </ul>
-    )
-  }
+  <p class="card-has">확인할 수 있는 것: {has.length > 0 ? has.join(', ') : '아직 없음'}</p>
 </li>
