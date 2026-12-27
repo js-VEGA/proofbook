@@ -39,6 +39,8 @@ const logs = await getLogs(project.id, { isPublic, hasRepo: !!p.repo });
 const mainLogs = logs.filter((l) => DEFAULT_TYPES.includes(l.type));
 const typeCounts = [...new Set(logs.map((l) => l.type))].map((t) => [t, logs.filter((l) => l.type === t).length] as const);
 
+// 고정폭 글꼴은 숫자에만 쓴다. 한글이 섞인 값에 걸면 글자 간격이 벌어진다.
+const isNumeric = (v: string) => !/[가-힣]/.test(v);
 const hasBaseline = p.results.some((r) => r.baseline); // 비교값이 한 줄도 없으면 "비교" 열을 그리지 않는다
 
 // 내용이 없는 블록은 구역을 만들지 않고 맨 아래 한 줄에 모은다. 없다는 사실은 숨기지 않는다.
@@ -118,8 +120,8 @@ const missing = [
                         {r.metric}
                         {r.note && <div class="is-todo">{r.note}</div>}
                       </td>
-                      <td class="num">{r.value}</td>
-                      {hasBaseline && <td class="base">{r.baseline ?? '–'}</td>}
+                      <td class:list={['num', isNumeric(r.value) && 'mono']}>{r.value}</td>
+                      {hasBaseline && <td class:list={['base', r.baseline && isNumeric(r.baseline) && 'mono']}>{r.baseline ?? '–'}</td>}
                     </tr>
                   ))}
                 </tbody>

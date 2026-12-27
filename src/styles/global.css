@@ -141,7 +141,7 @@ main {
   border-top: 1px solid var(--rule);
   padding-block: 1.5rem 2.5rem;
   color: var(--mute);
-  font-size: 0.8125rem;
+  font-size: 0.875rem;
   line-height: 1.6;
 }
 .site-foot p {
@@ -156,6 +156,12 @@ h1,
 h2,
 h3 {
   margin: 0;
+  text-wrap: balance; /* 제목 줄 길이를 고르게 */
+}
+p,
+li,
+dd {
+  text-wrap: pretty; /* 마지막 줄에 한 단어만 남지 않게 */
 }
 .page-title {
   font-weight: 700;
@@ -177,7 +183,7 @@ h3 {
   margin: 0;
   padding: 0;
   list-style: none;
-  font-size: 0.8125rem;
+  font-size: 0.875rem;
   line-height: 1.5;
 }
 .cite {
@@ -303,7 +309,7 @@ h3 {
 }
 .filter-row .name {
   min-width: 2.5rem;
-  font-size: 0.8125rem;
+  font-size: 0.875rem;
   color: var(--mute);
 }
 /* 필터는 상단 메뉴와 같은 모양: 고른 값에만 밑줄. .chip은 작업 로그의 유형 필터(버튼)다 */
@@ -521,9 +527,9 @@ h3 {
 }
 .sec-title {
   margin-bottom: 1rem;
-  font-size: 0.875rem;
-  font-weight: 600;
-  color: var(--mute);
+  font-size: 1.25rem;
+  font-weight: 700;
+  letter-spacing: -0.02em;
 }
 .more {
   margin: 1.5rem 0 0;
@@ -542,7 +548,7 @@ h3 {
   padding-top: 0.6rem;
   border-top: 1px solid var(--rule);
   font-family: var(--sans);
-  font-size: 0.8125rem;
+  font-size: 0.9375rem;
   font-weight: 600;
   line-height: 1.6;
   color: var(--mute);
@@ -628,7 +634,7 @@ h3 {
   flex-wrap: wrap;
   gap: 0.35rem 0.75rem;
   margin: 0;
-  font-size: 0.8125rem;
+  font-size: 0.875rem;
   color: var(--mute);
   align-content: start;
 }
@@ -732,19 +738,20 @@ table.results {
   vertical-align: top;
 }
 .results th {
-  font-size: 0.8125rem;
+  font-size: 0.875rem;
   font-weight: 600;
   color: var(--mute);
 }
 .results td.num {
-  font-family: var(--mono);
   font-weight: 600;
   white-space: nowrap;
 }
 .results td.base {
-  font-family: var(--mono);
   font-size: 0.875rem;
   color: var(--mute);
+}
+.results td.mono {
+  font-family: var(--mono); /* 한글이 없는 값에만 붙는다 */
 }
 .cover-link {
   position: relative; /* 안쪽 .sr 글의 기준점 */
@@ -772,6 +779,9 @@ table.results {
   line-height: 1.6;
   white-space: pre;
 }
+.cmd code {
+  font: inherit; /* 브라우저 기본값(code = monospace)이 지정한 글꼴을 덮지 않게 */
+}
 .kv {
   margin: 0.75rem 0 0;
   font-size: 0.9375rem;
@@ -791,7 +801,7 @@ table.results {
   margin-bottom: 0.4rem;
 }
 .links-block .kind {
-  font-size: 0.8125rem;
+  font-size: 0.875rem;
   color: var(--mute);
 }
 
@@ -801,7 +811,7 @@ table.results {
 }
 .about dt {
   margin-top: 1.25rem;
-  font-size: 0.8125rem;
+  font-size: 0.875rem;
   font-weight: 600;
   color: var(--mute);
 }
@@ -826,8 +836,8 @@ table.results {
   line-height: 1.6;
 }
 .log-date {
-  font-family: var(--mono);
-  font-size: 0.75rem;
+  font-variant-numeric: tabular-nums;
+  font-size: 0.875rem;
   color: var(--mute);
   white-space: nowrap;
 }
@@ -853,7 +863,7 @@ table.results {
     flex-wrap: nowrap;
   }
   .log-date {
-    flex: 0 0 5.75rem;
+    flex: 0 0 5.5rem;
   }
   .log-type {
     flex: 0 0 4.5rem;
@@ -918,10 +928,11 @@ table.results {
   justify-content: space-between;
   gap: 0.25rem 1rem;
   margin-top: 0.75rem;
-  font-size: 0.8125rem;
+  font-size: 0.875rem;
   color: var(--mute);
 }
 .heat-legend {
+  font-size: 0.8125rem;
   display: inline-flex;
   align-items: center;
   gap: 3px;
