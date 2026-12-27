@@ -38,6 +38,17 @@ const sections = splitSections(project.rendered?.html);
 const logs = await getLogs(project.id, { isPublic, hasRepo: !!p.repo });
 const mainLogs = logs.filter((l) => DEFAULT_TYPES.includes(l.type));
 const typeCounts = [...new Set(logs.map((l) => l.type))].map((t) => [t, logs.filter((l) => l.type === t).length] as const);
+
+const hasBaseline = p.results.some((r) => r.baseline); // 비교값이 한 줄도 없으면 "비교" 열을 그리지 않는다
+
+// 내용이 없는 블록은 구역을 만들지 않고 맨 아래 한 줄에 모은다. 없다는 사실은 숨기지 않는다.
+// 비공개 프로젝트의 재현은 "없음"이 아니라 "공개하지 않음"이라 원래 자리에 안내를 남긴다.
+// filter((x) => x !== false) : 조건이 거짓이라 false로 남은 칸을 버리고 문자열만 남긴다
+const missing = [
+  isPublic && !p.reproduce && '재현 명령',
+  !hasLinks && '연결된 논문·노트·프로젝트',
+  mainLogs.length === 0 && (logs.length > 0 ? '마일스톤 기록' : '작업 로그'),
+].filter((x) => x !== false);
 ---
 
 <Base title={p.title} description={p.summary}>
@@ -95,7 +106,7 @@ const typeCounts = [...new Set(logs.map((l) => l.type))].map((t) => [t, logs.fil
                   <tr>
                     <th scope="col">지표</th>
                     <th scope="col">값</th>
-                    <th scope="col">비교</th>
+                    {hasBaseline && <th scope="col">비교</th>}
                   </tr>
                 </thead>
                 <tbody>
@@ -106,7 +117,7 @@ const typeCounts = [...new Set(logs.map((l) => l.type))].map((t) => [t, logs.fil
                         {r.note && <div class="is-todo">{r.note}</div>}
                       </td>
                       <td class="num">{r.value}</td>
-                      <td class="base">{r.baseline ?? '–'}</td>
+                      {hasBaseline && <td class="base">{r.baseline ?? '–'}</td>}
                     </tr>
                   ))}
                 </tbody>
@@ -129,28 +140,30 @@ const typeCounts = [...new Set(logs.map((l) => l.type))].map((t) => [t, logs.fil
     }
 
     <!-- 블록 6. 재현 -->
-    <section class="sec" id="reproduce">
-      <h2 class="lbl">재현</h2>
-      <div class="body">
-        {
-          isPublic && p.reproduce ? (
-            <>
-              <pre class="cmd"><code>{p.reproduce}</code></pre>
-              {p.compute && <p class="kv">환경: {p.compute}</p>}
-            </>
-          ) : (
-            <p class="is-todo">{isPublic ? '아직 재현 명령이 없습니다.' : '비공개 프로젝트라 재현 명령을 공개하지 않습니다.'}</p>
-          )
-        }
-      </div>
-    </section>
+    {
+      (p.reproduce || !isPublic) && (
+        <section class="sec" id="reproduce">
+          <h2 class="lbl">재현</h2>
+          <div class="body">
+            {isPublic ? (
+              <>
+                <pre class="cmd"><code>{p.reproduce}</code></pre>
+                {p.compute && <p class="kv">환경: {p.compute}</p>}
+              </>
+            ) : (
+              <p class="is-todo">비공개 프로젝트라 재현 명령을 공개하지 않습니다.</p>
+            )}
+          </div>
+        </section>
+      )
+    }
 
     <!-- 블록 7. 연결 -->
-    <section class="sec" id="connections">
-      <h2 class="lbl">연결</h2>
-      <div class="body">
-        {
-          hasLinks ? (
+    {
+      hasLinks && (
+        <section class="sec" id="connections">
+          <h2 class="lbl">연결</h2>
+          <div class="body">
             <ul class="links-block">
               {papers.map((n) => (
                 <li>
@@ -180,38 +193,42 @@ const typeCounts = [...new Set(logs.map((l) => l.type))].map((t) => [t, logs.fil
                 </li>
               ))}
             </ul>
-          ) : (
-            <p class="is-todo">연결된 논문, 노트, 프로젝트가 없습니다.</p>
-          )
-        }
-      </div>
-    </section>
+          </div>
+        </section>
+      )
+    }
 
     <!-- 블록 8. 작업 로그: 기본은 마일스톤·실험만, "전체 커밋 보기"(<details>, JS 없이 열림)에서 전부 + 유형 필터(JS) -->
-    <section class="sec" id="log">
-      <h2 class="lbl">작업 로그</h2>
-      <div class="body">
-        {mainLogs.length > 0 ? <LogList items={mainLogs} /> : <p class="is-todo">아직 기록된 마일스톤이 없습니다.</p>}
-        {
-          logs.length > mainLogs.length && (
-            <details class="log-all">
-              <summary>전체 커밋 보기 ({logs.length})</summary>
-              <div class="log-filter" id="log-filter" hidden>
-                <button type="button" class="chip" data-type="" aria-pressed="true">
-                  전체
-                </button>
-                {typeCounts.map(([t, n]) => (
-                  <button type="button" class="chip" data-type={t} aria-pressed="false">
-                    {LOG_LABEL[t]} {n}
-                  </button>
-                ))}
-              </div>
-              <LogList items={logs} id="log-full" />
-            </details>
-          )
-        }
-      </div>
-    </section>
+    {
+      logs.length > 0 && (
+        <section class="sec" id="log">
+          <h2 class="lbl">작업 로그</h2>
+          <div class="body">
+            {mainLogs.length > 0 && <LogList items={mainLogs} />}
+            {
+              logs.length > mainLogs.length && (
+                <details class="log-all">
+                  <summary>전체 커밋 보기 ({logs.length})</summary>
+                  <div class="log-filter" id="log-filter" hidden>
+                    <button type="button" class="chip" data-type="" aria-pressed="true">
+                      전체
+                    </button>
+                    {typeCounts.map(([t, n]) => (
+                      <button type="button" class="chip" data-type={t} aria-pressed="false">
+                        {LOG_LABEL[t]} {n}
+                      </button>
+                    ))}
+                  </div>
+                  <LogList items={logs} id="log-full" />
+                </details>
+              )
+            }
+          </div>
+        </section>
+      )
+    }
+
+    {missing.length > 0 && <p class="missing">아직 없는 것: {missing.join(', ')}</p>}
   </article>
   <script is:inline>
     // 유형 필터: JS가 켜졌을 때만 버튼이 보이고, 눌린 유형의 로그만 남긴다.

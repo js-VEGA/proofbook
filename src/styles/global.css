@@ -567,6 +567,22 @@ h3 {
 .is-todo {
   color: var(--mute);
 }
+/* 비어 있는 블록을 모은 한 줄. 넓은 화면에서는 본문 칸에 맞춘다 */
+.missing {
+  margin: 2.25rem 0 0;
+  padding-top: 0.75rem;
+  border-top: 1px solid var(--rule);
+  color: var(--mute);
+}
+@media (min-width: 56rem) {
+  .missing {
+    max-width: 42rem;
+    margin-left: calc(var(--margin) + var(--gap));
+  }
+}
+.log-all:first-child {
+  margin-top: 0; /* 마일스톤이 없으면 "전체 커밋 보기"가 첫 줄이다 */
+}
 
 /* 결과표 */
 .table-wrap {

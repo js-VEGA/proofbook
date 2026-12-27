@@ -2,7 +2,7 @@
 import Base from '../layouts/Base.astro';
 ---
 
-<Base title="소개" description="proofbook을 만든 임진성의 소개와 연락처.">
+<Base title="소개" description="proofbook을 만든 임진성의 소개.">
   <div class="about">
     <h1 class="page-title">소개</h1>
     <p class="lede">proofbook은 프로젝트와 논문을 결과 수치, 레포, 재현 명령과 함께 남기는 기록장입니다.</p>
@@ -17,11 +17,9 @@ import Base from '../layouts/Base.astro';
       <dt>이력 요약</dt>
       <dd>성균관대학교 컴퓨터공학과 재학. 공공데이터·AI 공모전에 참가했다(해썹인증원 경진대회 장려상, 고용24 AI 해커톤 결선).</dd>
 
-      <dt>연락처</dt>
-      <dd class="is-todo">TODO: 공개할 연락처를 직접 정할 것</dd>
-
-      <dt>이력서</dt>
-      <dd class="is-todo">TODO: PDF 파일이 준비되면 링크를 건다</dd>
+      {/* TODO: 값이 생기면 아래 두 항목을 넣는다. 이 주석은 빌드된 HTML에 나가지 않는다.
+          <dt>연락처</dt> 공개할 연락처를 직접 정할 것
+          <dt>이력서</dt> PDF 파일이 준비되면 링크를 건다 */}
     </dl>
   </div>
 </Base>
