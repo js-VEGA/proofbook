@@ -339,6 +339,7 @@ dd {
   font-size: 0.875rem;
   color: var(--mute);
 }
+.lede + .count { margin-top: 1.5rem; }
 .empty {
   padding: 1.5rem;
   border: 1px dashed var(--rule);
