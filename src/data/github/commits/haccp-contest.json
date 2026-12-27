@@ -1,0 +1,296 @@
+[
+  {
+    "sha": "a2f6d417893f222c85989a545395ea610885367a",
+    "date": "2026-09-21T14:03:21Z",
+    "url": "https://github.com/js-VEGA/haccp-contest-2026/commit/a2f6d417893f222c85989a545395ea610885367a",
+    "message": "제출용 그림 4종과 기획서 v2.1 (현행 제도 반영)"
+  },
+  {
+    "sha": "14617b33e67fdd8abe44dba987b169a93e3b9778",
+    "date": "2026-09-21T13:33:04Z",
+    "url": "https://github.com/js-VEGA/haccp-contest-2026/commit/14617b33e67fdd8abe44dba987b169a93e3b9778",
+    "message": "Stage 1-D: 회수-인증 품목 단위 연계 검증과 기획서 v2"
+  },
+  {
+    "sha": "6f7ad3f35b3732473e44137359e6c88d712fd20d",
+    "date": "2026-09-20T12:36:17Z",
+    "url": "https://github.com/js-VEGA/haccp-contest-2026/commit/6f7ad3f35b3732473e44137359e6c88d712fd20d",
+    "message": "기획서 초안 작성 및 devlog 11 기록"
+  },
+  {
+    "sha": "6b5fd0a09fd8ca2eb162b5add47857ca8e880070",
+    "date": "2026-09-20T12:33:03Z",
+    "url": "https://github.com/js-VEGA/haccp-contest-2026/commit/6b5fd0a09fd8ca2eb162b5add47857ca8e880070",
+    "message": "Stage 1-C: 설명축을 인증여부에서 품목유형으로 전환"
+  },
+  {
+    "sha": "cb04b1f5b962d60098f1d6f18e402b2381914574",
+    "date": "2026-09-20T12:11:29Z",
+    "url": "https://github.com/js-VEGA/haccp-contest-2026/commit/cb04b1f5b962d60098f1d6f18e402b2381914574",
+    "message": "docs: retract two interpretations and record the corrected findings"
+  },
+  {
+    "sha": "cb6bd5f1aa8bf48e783e750a260c9e5c370bb8d7",
+    "date": "2026-09-20T06:46:19Z",
+    "url": "https://github.com/js-VEGA/haccp-contest-2026/commit/cb6bd5f1aa8bf48e783e750a260c9e5c370bb8d7",
+    "message": "Fix docstring statistics in stage1b_hazard.py"
+  },
+  {
+    "sha": "4bf95923e617e54235b77e0f20bdc046d9df4500",
+    "date": "2026-09-20T06:32:41Z",
+    "url": "https://github.com/js-VEGA/haccp-contest-2026/commit/4bf95923e617e54235b77e0f20bdc046d9df4500",
+    "message": "fix(pipeline): isolate Stage 1-A/1-B failures and caveat the headline figure"
+  },
+  {
+    "sha": "3506cf5427167191fe93ecff20c220bf10bb7d33",
+    "date": "2026-09-20T06:32:27Z",
+    "url": "https://github.com/js-VEGA/haccp-contest-2026/commit/3506cf5427167191fe93ecff20c220bf10bb7d33",
+    "message": "fix(stage1b): decompose hazard chi-square, surface classifier coverage, document tenure honestly"
+  },
+  {
+    "sha": "43912027e892052b4f7625dca07958523866b3d0",
+    "date": "2026-09-20T06:32:09Z",
+    "url": "https://github.com/js-VEGA/haccp-contest-2026/commit/43912027e892052b4f7625dca07958523866b3d0",
+    "message": "fix(preprocessing): rename years_since_cert to years_since_latest_cert"
+  },
+  {
+    "sha": "8c18baeb91377791572a85bdd0d391a4134b6919",
+    "date": "2026-09-20T06:32:01Z",
+    "url": "https://github.com/js-VEGA/haccp-contest-2026/commit/8c18baeb91377791572a85bdd0d391a4134b6919",
+    "message": "fix(stage1a): add the missing NegBin+cluster spec and fix cluster p-value distribution"
+  },
+  {
+    "sha": "1ad67fb84fb09033503678cf1c0efee91688f90e",
+    "date": "2026-09-20T06:01:00Z",
+    "url": "https://github.com/js-VEGA/haccp-contest-2026/commit/1ad67fb84fb09033503678cf1c0efee91688f90e",
+    "message": "feat(stage1b): assemble deep-dive tables, tests, and severity figure"
+  },
+  {
+    "sha": "15a672ac927d1d7c446e64b85c94a8e6c34f17df",
+    "date": "2026-09-20T04:44:00Z",
+    "url": "https://github.com/js-VEGA/haccp-contest-2026/commit/15a672ac927d1d7c446e64b85c94a8e6c34f17df",
+    "message": "feat(stage1b): control for product type with an ordinal model of recall grade"
+  },
+  {
+    "sha": "e3c57ffda5db37917e52a36b3eaed2256a86f721",
+    "date": "2026-09-20T04:36:10Z",
+    "url": "https://github.com/js-VEGA/haccp-contest-2026/commit/e3c57ffda5db37917e52a36b3eaed2256a86f721",
+    "message": "feat(stage1b): compare recall severity and hazard type by certification status"
+  },
+  {
+    "sha": "5296d15f2e8f749c989987bc0a6321fa708f6d2a",
+    "date": "2026-09-20T04:31:41Z",
+    "url": "https://github.com/js-VEGA/haccp-contest-2026/commit/5296d15f2e8f749c989987bc0a6321fa708f6d2a",
+    "message": "feat(preprocessing): expose years elapsed since the governing certification"
+  },
+  {
+    "sha": "9fc6666dd2e95e14fb13b7d76becb982fd627a40",
+    "date": "2026-09-20T04:24:37Z",
+    "url": "https://github.com/js-VEGA/haccp-contest-2026/commit/9fc6666dd2e95e14fb13b7d76becb982fd627a40",
+    "message": "test(preprocessing): add regression coverage for extended hazard keywords"
+  },
+  {
+    "sha": "ae889d3001df2909dc403a55dc8548020b464eb3",
+    "date": "2026-09-20T04:15:29Z",
+    "url": "https://github.com/js-VEGA/haccp-contest-2026/commit/ae889d3001df2909dc403a55dc8548020b464eb3",
+    "message": "feat(preprocessing): map recall reasons onto HACCP hazard categories"
+  },
+  {
+    "sha": "d327af4a8242705d4d0603a50f12c0e919e96295",
+    "date": "2026-09-20T04:04:43Z",
+    "url": "https://github.com/js-VEGA/haccp-contest-2026/commit/d327af4a8242705d4d0603a50f12c0e919e96295",
+    "message": "feat(stage1a): report a specification table instead of a single estimate"
+  },
+  {
+    "sha": "fb425597258d155d3205dd97096e0e898a18e8fd",
+    "date": "2026-09-20T03:57:08Z",
+    "url": "https://github.com/js-VEGA/haccp-contest-2026/commit/fb425597258d155d3205dd97096e0e898a18e8fd",
+    "message": "feat(stage1a): add quasi-Poisson and cluster-robust standard error options"
+  },
+  {
+    "sha": "8e34ce4356ac8151f804f337fe9d9021ca8eb0eb",
+    "date": "2026-09-20T03:52:32Z",
+    "url": "https://github.com/js-VEGA/haccp-contest-2026/commit/8e34ce4356ac8151f804f337fe9d9021ca8eb0eb",
+    "message": "fix(task-1): make integration test fixture overdispersed"
+  },
+  {
+    "sha": "f3be9f63109298ca472cf6bfad64614040c2abda",
+    "date": "2026-09-20T03:50:04Z",
+    "url": "https://github.com/js-VEGA/haccp-contest-2026/commit/f3be9f63109298ca472cf6bfad64614040c2abda",
+    "message": "fix(task-1): revert run_stage1.py to pre-fix state (no try-except)"
+  },
+  {
+    "sha": "634fa90e165c0c18ddf9138ad7fb2ace2dc26220",
+    "date": "2026-09-20T03:45:59Z",
+    "url": "https://github.com/js-VEGA/haccp-contest-2026/commit/634fa90e165c0c18ddf9138ad7fb2ace2dc26220",
+    "message": "fix(task-1): remove silent alpha clamp, raise on underdispersed data, add overdispersed test fixture"
+  },
+  {
+    "sha": "2f7752ae1689819bad750f582466a99b562682a1",
+    "date": "2026-09-20T03:38:03Z",
+    "url": "https://github.com/js-VEGA/haccp-contest-2026/commit/2f7752ae1689819bad750f582466a99b562682a1",
+    "message": "feat(stage1a): estimate NB dispersion parameter instead of defaulting to 1.0"
+  },
+  {
+    "sha": "7231874f38dd2f964942882c7b9cdaac5b9a7273",
+    "date": "2026-09-20T03:34:38Z",
+    "url": "https://github.com/js-VEGA/haccp-contest-2026/commit/7231874f38dd2f964942882c7b9cdaac5b9a7273",
+    "message": "docs: drop unreachable nan branch from the hazard classifier plan"
+  },
+  {
+    "sha": "07e87298aa63e7a54c96be2c2aac62c396f55caf",
+    "date": "2026-09-20T01:07:43Z",
+    "url": "https://github.com/js-VEGA/haccp-contest-2026/commit/07e87298aa63e7a54c96be2c2aac62c396f55caf",
+    "message": "docs: plan inference correction and recall deep-dive"
+  },
+  {
+    "sha": "1e12d4483c457abab460d2d5ba9b7da38ea4ae9a",
+    "date": "2026-09-20T00:49:16Z",
+    "url": "https://github.com/js-VEGA/haccp-contest-2026/commit/1e12d4483c457abab460d2d5ba9b7da38ea4ae9a",
+    "message": "docs: add devlog covering the project from inception to first real results"
+  },
+  {
+    "sha": "0c92657a13cbbdbdd43861e3c472dc727ff79e5b",
+    "date": "2026-09-19T08:25:26Z",
+    "url": "https://github.com/js-VEGA/haccp-contest-2026/commit/0c92657a13cbbdbdd43861e3c472dc727ff79e5b",
+    "message": "fix(stage1a): replace binary treated flag with continuous log(haccp_count)"
+  },
+  {
+    "sha": "c671445fde61b2e94310b304d090ab012cc29b24",
+    "date": "2026-09-17T07:10:18Z",
+    "url": "https://github.com/js-VEGA/haccp-contest-2026/commit/c671445fde61b2e94310b304d090ab012cc29b24",
+    "message": "fix: HACCP 수집 페이싱 추가 및 무결성 검사에서 assert 제거 (#6)"
+  },
+  {
+    "sha": "67606887d19b039853b97bd4f2cce78f232452f4",
+    "date": "2026-09-17T07:09:02Z",
+    "url": "https://github.com/js-VEGA/haccp-contest-2026/commit/67606887d19b039853b97bd4f2cce78f232452f4",
+    "message": "fix: 페이지네이션 청크마다 RESULT.CODE 검증하도록 수정 (#5)"
+  },
+  {
+    "sha": "eb0b540b70beddedd382f53e62915e5081ca9e3b",
+    "date": "2026-09-17T07:08:01Z",
+    "url": "https://github.com/js-VEGA/haccp-contest-2026/commit/eb0b540b70beddedd382f53e62915e5081ca9e3b",
+    "message": "fix: Parallel Trends 그림의 한글 글리프 깨짐(네모 박스) 수정 (#4)"
+  },
+  {
+    "sha": "3421fb1291feb5a5d33ccc80be6a5b0b7641884a",
+    "date": "2026-09-17T07:07:24Z",
+    "url": "https://github.com/js-VEGA/haccp-contest-2026/commit/3421fb1291feb5a5d33ccc80be6a5b0b7641884a",
+    "message": "fix: 빈 문자열 업체명 키 충돌로 인한 오탐 매칭 방지 (#2)"
+  },
+  {
+    "sha": "7e951d619dc974ae9bd6da0fa3ad02dd388c2526",
+    "date": "2026-09-17T07:06:27Z",
+    "url": "https://github.com/js-VEGA/haccp-contest-2026/commit/7e951d619dc974ae9bd6da0fa3ad02dd388c2526",
+    "message": "fix: 인증종료일 2500-12-31 센티널 값 파싱 오류 수정 (#1)"
+  },
+  {
+    "sha": "84ce71d81a9e90547e40044f0d60288a556d6fcd",
+    "date": "2026-09-17T06:50:13Z",
+    "url": "https://github.com/js-VEGA/haccp-contest-2026/commit/84ce71d81a9e90547e40044f0d60288a556d6fcd",
+    "message": "feat: Stage 1 전체 파이프라인 오케스트레이터 추가"
+  },
+  {
+    "sha": "e2cb70ed3db0b17eb9ea72404575c2c30aa66e2f",
+    "date": "2026-09-17T06:49:02Z",
+    "url": "https://github.com/js-VEGA/haccp-contest-2026/commit/e2cb70ed3db0b17eb9ea72404575c2c30aa66e2f",
+    "message": "feat: Parallel Trends 시각화 함수 추가"
+  },
+  {
+    "sha": "cb9a4d8365ce60446f85940f95630839359e4d02",
+    "date": "2026-09-17T06:43:38Z",
+    "url": "https://github.com/js-VEGA/haccp-contest-2026/commit/cb9a4d8365ce60446f85940f95630839359e4d02",
+    "message": "feat: Stage 1-B 대표성 비교 리포트 모듈 추가"
+  },
+  {
+    "sha": "a1c198955e9a3bb5e073788929d199489bee9f02",
+    "date": "2026-09-17T06:38:30Z",
+    "url": "https://github.com/js-VEGA/haccp-contest-2026/commit/a1c198955e9a3bb5e073788929d199489bee9f02",
+    "message": "feat: 업체명 정규화 및 회수-HACCP 조인 로직 추가"
+  },
+  {
+    "sha": "f2c01255c2353efdbe313f3c3e9af5e23a14208e",
+    "date": "2026-09-17T06:35:34Z",
+    "url": "https://github.com/js-VEGA/haccp-contest-2026/commit/f2c01255c2353efdbe313f3c3e9af5e23a14208e",
+    "message": "test: fit_negative_binomial 회귀 테스트 추가"
+  },
+  {
+    "sha": "c01f2cfc35f4172d52fa99e550ad7f1168f81d79",
+    "date": "2026-09-17T06:30:34Z",
+    "url": "https://github.com/js-VEGA/haccp-contest-2026/commit/c01f2cfc35f4172d52fa99e550ad7f1168f81d79",
+    "message": "feat: Stage 1-A Poisson/NegBin DiD 추정 모듈 추가"
+  },
+  {
+    "sha": "832d70ce529d1456eee4839d35e6474891ceb8f0",
+    "date": "2026-09-17T06:24:18Z",
+    "url": "https://github.com/js-VEGA/haccp-contest-2026/commit/832d70ce529d1456eee4839d35e6474891ceb8f0",
+    "message": "feat: 시도x연도 패널 구축 로직 추가"
+  },
+  {
+    "sha": "350085064b5937e9677d772b3e4f36f2cb085853",
+    "date": "2026-09-17T06:12:45Z",
+    "url": "https://github.com/js-VEGA/haccp-contest-2026/commit/350085064b5937e9677d772b3e4f36f2cb085853",
+    "message": "fix: totalCount 타입 강제 변환 (string to int)"
+  },
+  {
+    "sha": "6faec997ebca0433357bb2875edd948bba95188e",
+    "date": "2026-09-17T06:10:08Z",
+    "url": "https://github.com/js-VEGA/haccp-contest-2026/commit/6faec997ebca0433357bb2875edd948bba95188e",
+    "message": "feat: 전량 수집 오케스트레이터 추가"
+  },
+  {
+    "sha": "773d3f76d20592e57acebb68cca2d76f78a5888d",
+    "date": "2026-09-17T06:05:21Z",
+    "url": "https://github.com/js-VEGA/haccp-contest-2026/commit/773d3f76d20592e57acebb68cca2d76f78a5888d",
+    "message": "feat: 식품안전나라 공용 수집기 추가 (식중독 I2848, 회수 I0490)"
+  },
+  {
+    "sha": "b62e24e3179554adda2aea86f09ad3b1c628c198",
+    "date": "2026-09-17T06:01:25Z",
+    "url": "https://github.com/js-VEGA/haccp-contest-2026/commit/b62e24e3179554adda2aea86f09ad3b1c628c198",
+    "message": "feat: HACCP 인증업체정보 전량 수집기 추가"
+  },
+  {
+    "sha": "3e997799cb90d38ca66b4d7ea1b252cfdcee557b",
+    "date": "2026-09-17T05:58:05Z",
+    "url": "https://github.com/js-VEGA/haccp-contest-2026/commit/3e997799cb90d38ca66b4d7ea1b252cfdcee557b",
+    "message": "fix: test_get_json_with_retry_raises_apierror_after_exhausting_retries 재시도 횟수 검증 추가"
+  },
+  {
+    "sha": "d702b22d086fff32725c1fc8529f83e90db168ff",
+    "date": "2026-09-17T05:54:53Z",
+    "url": "https://github.com/js-VEGA/haccp-contest-2026/commit/d702b22d086fff32725c1fc8529f83e90db168ff",
+    "message": "feat: API 재시도 공통 클라이언트 추가"
+  },
+  {
+    "sha": "2c73a3aae2390866d21b2084f2c71f5512c183cd",
+    "date": "2026-09-17T02:53:37Z",
+    "url": "https://github.com/js-VEGA/haccp-contest-2026/commit/2c73a3aae2390866d21b2084f2c71f5512c183cd",
+    "message": "fix: normalize_sido now handles pandas NaN gracefully"
+  },
+  {
+    "sha": "f3c0aeb05da084e7dc9891452e8f4bf7a9de8c82",
+    "date": "2026-09-17T02:48:25Z",
+    "url": "https://github.com/js-VEGA/haccp-contest-2026/commit/f3c0aeb05da084e7dc9891452e8f4bf7a9de8c82",
+    "message": "feat: 시도명 정규화 유틸리티 추가 (전남광주 통합 16개 단위)"
+  },
+  {
+    "sha": "2eb445223436473d3f05039c35e7701c9b0b4c06",
+    "date": "2026-09-17T01:43:42Z",
+    "url": "https://github.com/js-VEGA/haccp-contest-2026/commit/2eb445223436473d3f05039c35e7701c9b0b4c06",
+    "message": "계획: Stage 1 데이터 수집·패널·분석 구현계획 작성"
+  },
+  {
+    "sha": "e497fbb0f832374d9b78af96e0714a47026c0d22",
+    "date": "2026-09-17T01:36:40Z",
+    "url": "https://github.com/js-VEGA/haccp-contest-2026/commit/e497fbb0f832374d9b78af96e0714a47026c0d22",
+    "message": "환경: Python 3.12 venv로 전환, 분석 스택 버전 고정"
+  },
+  {
+    "sha": "85dacf334fc2c999f5278927fa854186559547b5",
+    "date": "2026-09-16T14:21:09Z",
+    "url": "https://github.com/js-VEGA/haccp-contest-2026/commit/85dacf334fc2c999f5278927fa854186559547b5",
+    "message": "초기 커밋: 프로젝트 골격 + 정찰 결과 반영한 Stage 1 설계"
+  }
+]

@@ -1,5 +1,41 @@
 [
   {
+    "sha": "3634859ad48612534a4020fa71a68a136daab79c",
+    "date": "2026-12-27T13:19:13Z",
+    "url": "https://github.com/js-VEGA/proofbook/commit/3634859ad48612534a4020fa71a68a136daab79c",
+    "message": "docs(status): 해썹 공개 전환과 시드 채우기 완료 반영"
+  },
+  {
+    "sha": "0080b60e4d4e2ff507e8cea92a9dca96b0bcd964",
+    "date": "2026-12-27T13:19:12Z",
+    "url": "https://github.com/js-VEGA/proofbook/commit/0080b60e4d4e2ff507e8cea92a9dca96b0bcd964",
+    "message": "fix(content): 해썹 p값을 군집 보정 여부로 나눠 설명"
+  },
+  {
+    "sha": "5a582dbffb57eee1ad2ee116c44849f2a49fadbe",
+    "date": "2026-12-27T12:55:08Z",
+    "url": "https://github.com/js-VEGA/proofbook/commit/5a582dbffb57eee1ad2ee116c44849f2a49fadbe",
+    "message": "docs(tasks): 시드 2개 채우기 완료 표시와 인계 갱신"
+  },
+  {
+    "sha": "66cb5500495e8f8aa6283b63db52efeef4b44e2c",
+    "date": "2026-12-27T12:55:07Z",
+    "url": "https://github.com/js-VEGA/proofbook/commit/66cb5500495e8f8aa6283b63db52efeef4b44e2c",
+    "message": "docs(content): 수상 이벤트 날짜를 시상식 날짜로 채움"
+  },
+  {
+    "sha": "dda8bd261e78b43625dd86c22fda689f307297f2",
+    "date": "2026-12-27T12:55:07Z",
+    "url": "https://github.com/js-VEGA/proofbook/commit/dda8bd261e78b43625dd86c22fda689f307297f2",
+    "message": "fix(content): 고용24 해커톤 κ 지표를 나누고 본문·그림 추가"
+  },
+  {
+    "sha": "aa0405ea91f2ae27f743c89c2222b2fac03527a4",
+    "date": "2026-12-27T12:55:07Z",
+    "url": "https://github.com/js-VEGA/proofbook/commit/aa0405ea91f2ae27f743c89c2222b2fac03527a4",
+    "message": "fix(content): 해썹 공모전 수상 내용 바로잡고 본문·그림 추가"
+  },
+  {
     "sha": "7fa5aeedbf5de38163629cff80c976f0da4be38f",
     "date": "2026-12-27T12:21:39Z",
     "url": "https://github.com/js-VEGA/proofbook/commit/7fa5aeedbf5de38163629cff80c976f0da4be38f",
