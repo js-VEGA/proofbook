@@ -1,5 +1,47 @@
 [
   {
+    "sha": "b576147b3fd1f0aed6a936fa08257582d43e0b4c",
+    "date": "2026-12-27T15:49:18Z",
+    "url": "https://github.com/js-VEGA/proofbook/commit/b576147b3fd1f0aed6a936fa08257582d43e0b4c",
+    "message": "docs(tasks): 화면 정리 완료와 남은 할 일 반영"
+  },
+  {
+    "sha": "343c31ca15cccf34937fc63436ec300831a5156d",
+    "date": "2026-12-27T15:49:18Z",
+    "url": "https://github.com/js-VEGA/proofbook/commit/343c31ca15cccf34937fc63436ec300831a5156d",
+    "message": "fix(ui): 개수 글자 간격과 프로젝트 목록 소개 문장 수정"
+  },
+  {
+    "sha": "8525184c75dddc60bc4a61e0e2ef7b800db46719",
+    "date": "2026-12-27T14:11:35Z",
+    "url": "https://github.com/js-VEGA/proofbook/commit/8525184c75dddc60bc4a61e0e2ef7b800db46719",
+    "message": "docs(decision): 홈 판정표 결정 기록과 작업 목록 갱신"
+  },
+  {
+    "sha": "f6be5af062daf08ca7d653bb21442270b527735a",
+    "date": "2026-12-27T14:10:01Z",
+    "url": "https://github.com/js-VEGA/proofbook/commit/f6be5af062daf08ca7d653bb21442270b527735a",
+    "message": "refactor(ui): 글자 크기와 고정폭 글꼴 적용 범위 정리"
+  },
+  {
+    "sha": "ad1dc981a084980e986bb223b515db325f5b7c96",
+    "date": "2026-12-27T14:08:30Z",
+    "url": "https://github.com/js-VEGA/proofbook/commit/ad1dc981a084980e986bb223b515db325f5b7c96",
+    "message": "refactor(ui): 태그와 증거 점을 글자로 바꾸고 필터 정리"
+  },
+  {
+    "sha": "b13f48166a7946d64056a318cc113f66d5176876",
+    "date": "2026-12-27T14:06:48Z",
+    "url": "https://github.com/js-VEGA/proofbook/commit/b13f48166a7946d64056a318cc113f66d5176876",
+    "message": "feat(home): 카드 대신 판정표를 넣고 checks 필드 추가"
+  },
+  {
+    "sha": "503446c962b044779c53f955321203c0f0ca1deb",
+    "date": "2026-12-27T14:05:17Z",
+    "url": "https://github.com/js-VEGA/proofbook/commit/503446c962b044779c53f955321203c0f0ca1deb",
+    "message": "fix(site): 사실과 다른 안내 문구와 빈 구역 정리"
+  },
+  {
     "sha": "3634859ad48612534a4020fa71a68a136daab79c",
     "date": "2026-12-27T13:19:13Z",
     "url": "https://github.com/js-VEGA/proofbook/commit/3634859ad48612534a4020fa71a68a136daab79c",
