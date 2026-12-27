@@ -69,6 +69,18 @@ const projects = defineCollection({
         notes: z.array(reference('notes')).default([]),
         award: z.string().optional(), // 예: '장려상'
         featured: z.boolean().default(false), // 홈 대표 3개
+        // 홈 판정표의 행. 무엇을 확인하려 했고(claim) 기준·결과·판정이 무엇인지 (결정 기록 0007)
+        checks: z
+          .array(
+            z.object({
+              claim: z.string(), // 확인하려던 것
+              criterion: z.string(), // 기준
+              result: z.string(), // 결과
+              verdict: z.string(), // 판정. 색만으로 구분하지 않게 항상 글자로 적는다
+              met: z.boolean(), // 기준을 만족했는가. true인 판정만 파란색
+            }),
+          )
+          .default([]),
       })
       // refine : 필드 하나로는 못 거는 "필드 사이의 규칙"을 거는 검증. 이 두 줄이 plan.md 2장 완료 기준을 빌드로 강제한다.
       .refine((p) => p.status !== 'done' || (p.headline && p.results.length > 0), {

@@ -22,6 +22,10 @@ repo: js-VEGA/naeil-ai-jindan
 demo: https://naeil-ai-jindan.vercel.app
 award: 참가상(한국고용정보원장상) · 결선 진출
 stack: [Python, React, Vite, Vercel Functions, Claude Sonnet, 고용24 OpenAPI]
+featured: true
+checks:
+  - { claim: "AI의 판정이 사람의 판정과 일치한다", criterion: "κ 0.6", result: "κ 0.51", verdict: "목표 미달", met: false }
+  - { claim: "과업에 맞는 NCS 능력단위를 상위 3개 안에 찾는다", criterion: "키워드 검색 82%", result: "92%", verdict: "비교 대상보다 높음", met: true }
 ---
 
 ## 계기

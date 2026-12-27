@@ -20,6 +20,10 @@ cover: ./haccp-contest.png
 repo: js-VEGA/haccp-contest-2026
 stack: [Python, pandas, statsmodels, SciPy, Matplotlib]
 award: 데이터 분석 부문 장려상(부문 1팀)
+featured: true
+checks:
+  - { claim: "HACCP 인증이 늘면 식중독이 줄어든다", criterion: "유의수준 5%", result: "군집 보정하면 p=0.052, 0.326", verdict: "판정 불가", met: false }
+  - { claim: "'인증업체 회수'는 인증받은 품목의 회수다", criterion: "없음(전수 대조)", result: "128건 중 80건(62.5%)", verdict: "일부만 맞음", met: false }
 ---
 
 ## 계기

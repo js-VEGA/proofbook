@@ -1,48 +1,47 @@
 ---
 import Base from '../layouts/Base.astro';
-import ProjectCard from '../components/ProjectCard.astro';
+import VerdictTable from '../components/VerdictTable.astro';
 import Heatmap from '../components/Heatmap.astro';
 import { getProjects } from '../lib/projects';
+import { getPapers } from '../lib/papers';
 
 const projects = await getProjects();
-// 홈 임시 버전: 진행 중 2개 + 대표 3개. 이번 주 논문과 히트맵은 M2·M3에서 넣는다 (plan.md 9장).
-const active = projects.filter((p) => p.data.status === 'active').slice(0, 2);
 const featured = projects.filter((p) => p.data.featured).slice(0, 3);
+const active = projects.find((p) => p.data.status === 'active'); // 시작일 최신순이라 첫 번째가 가장 최근 것
+// reduce : 배열을 훑으며 값 하나로 줄인다. 여기서는 읽은 날이 가장 늦은 논문을 남긴다 (C++ std::max_element)
+const papers = await getPapers();
+const latest = papers.length > 0 ? papers.reduce((a, b) => (b.data.read > a.data.read ? b : a)) : undefined;
 ---
 
 <Base>
-  <section class="hero">
-    <h1>
-      만든 것과 읽은 것을, 증거와 함께 남깁니다.
-    </h1>
-    <p class="foot">
-      완료한 프로젝트에 결과 수치가 없거나 공개 프로젝트에 레포가 없으면, 이 사이트는 빌드 단계에서 멈춥니다.
-    </p>
-    <p class="who">임진성의 프로젝트·논문·노트 아카이브.</p>
-  </section>
+  <h1 class="home-title">임진성의 프로젝트와 논문 기록</h1>
+  <p class="home-intro">확인하려던 것과 기준, 결과를 맞지 않은 것까지 그대로 적습니다.</p>
 
-  <section class="home-sec" aria-labelledby="now">
-    <h2 class="sec-title" id="now">지금 하는 일</h2>
-    {
-      active.length > 0 ? (
-        <ul class="grid">{active.map((project) => <ProjectCard project={project} />)}</ul>
-      ) : (
-        <p class="empty">진행 중인 프로젝트가 없습니다. 예정된 프로젝트는 목록에서 볼 수 있습니다.</p>
-      )
-    }
-  </section>
+  <VerdictTable projects={featured} />
+  <p class="more"><a href="/projects/">프로젝트 {projects.length}개 모두 보기</a></p>
 
-  <section class="home-sec" aria-labelledby="featured">
-    <h2 class="sec-title" id="featured">대표 프로젝트</h2>
-    {
-      featured.length > 0 ? (
-        <ul class="grid">{featured.map((project) => <ProjectCard project={project} />)}</ul>
-      ) : (
-        <p class="empty">대표 프로젝트는 완료한 프로젝트 중에서 고릅니다.</p>
-      )
-    }
-    <p class="more"><a href="/projects/">전체 프로젝트 보기 →</a></p>
-  </section>
+  {
+    (active || latest) && (
+      <dl class="now">
+        {active && (
+          <div>
+            <dt>지금 하는 일</dt>
+            <dd>
+              <a href={`/projects/${active.id}/`}>{active.data.title}</a> <span class="now-sum">{active.data.summary}</span>
+            </dd>
+          </div>
+        )}
+        {latest && (
+          <div>
+            <dt>최근 읽은 논문</dt>
+            <dd>
+              <a href={`/papers/${latest.id}/`}>{latest.data.title}</a>
+            </dd>
+          </div>
+        )}
+      </dl>
+    )
+  }
 
   <!-- 데이터가 없으면(sync를 한 번도 못 돌렸으면) Heatmap이 아무것도 그리지 않는다 -->
   <section class="home-sec" aria-labelledby="activity">

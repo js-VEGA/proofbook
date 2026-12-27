@@ -108,7 +108,7 @@ Astro 6이 현재 메이저 버전이고 Content Collections가 핵심 기능이
 
 | 경로 | 내용 | 데이터 |
 |---|---|---|
-| `/` | 한 줄 소개, 지금 하는 일(진행 중 프로젝트 2개), 대표 프로젝트 3개, 이번 주 논문, 활동 히트맵 | projects, papers, github |
+| `/` | 한 줄 소개, 대표 프로젝트 3개의 판정표(확인하려던 것·기준·결과·판정), 지금 하는 일, 최근 읽은 논문, 활동 히트맵 | projects, papers, github |
 | `/projects` | 전체 목록, 유형·상태·기술 필터, 정렬(최신/대표) | projects |
 | `/projects/[slug]` | 프로젝트 상세 (아래 명세) | projects, logs, github, papers, notes |
 | `/papers` | 읽은 논문 목록, 주차 순, 분야 필터 | papers |
@@ -201,6 +201,13 @@ const projects = defineCollection({
     notes: z.array(reference('notes')).default([]),
     award: z.string().optional(),           // 예: '장려상'
     featured: z.boolean().default(false),   // 홈 대표 3개
+    checks: z.array(z.object({              // 홈 판정표의 행 (결정 기록 0007)
+      claim: z.string(),                    // 확인하려던 것
+      criterion: z.string(),                // 기준
+      result: z.string(),                   // 결과
+      verdict: z.string(),                  // 판정, 항상 글자로 적는다
+      met: z.boolean(),                     // 기준을 만족했는가
+    })).default([]),
   }).refine(p => p.status !== 'done' || (p.headline && p.results.length > 0),
     { message: 'done 프로젝트는 headline과 results가 필수' })
     .refine(p => p.visibility === 'private' || p.status === 'planned' || !!p.repo,

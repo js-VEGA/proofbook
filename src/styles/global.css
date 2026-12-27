@@ -383,22 +383,180 @@ h3 {
 }
 
 /* ── 홈 ────────────────────────────────────────── */
-.hero h1 {
+.home-title {
   font-weight: 700;
   letter-spacing: -0.02em;
-  font-size: clamp(1.75rem, 6vw, 3rem);
-  line-height: 1.4;
-  max-width: 22ch;
+  font-size: clamp(1.5rem, 1.2rem + 1.4vw, 2rem);
+  line-height: 1.35;
 }
-.hero .foot {
-  margin: 1.25rem 0 0;
-  max-width: 40rem;
-  font-size: 0.8125rem;
+.home-intro {
+  margin: 0.5rem 0 0;
   color: var(--mute);
 }
-.hero .who {
-  margin: 1.5rem 0 0;
+
+/* 판정표: 상자와 배경 없이 선으로만 나눈다. 맨 위 선 하나만 굵다. */
+.verdicts {
+  --v-cols: 37.5% 21.65% 26.7% 1fr;
+  margin-top: 2.25rem;
+}
+.v-cols {
+  display: none; /* 좁은 화면에서는 칸마다 이름을 적으므로 필요 없다 */
+}
+.v-item {
+  padding-block: 1.25rem 1.5rem;
+  border-bottom: 1px solid var(--rule);
+}
+.v-cols + .v-item {
+  border-top: 2px solid var(--ink);
+}
+.v-title {
+  font-size: 1.125rem;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  line-height: 1.45;
+}
+.v-title a {
+  color: var(--ink);
+  text-decoration: none;
+}
+.v-title a:hover {
+  color: var(--cite);
+  text-decoration: underline;
+}
+.v-meta {
+  margin: 0.15rem 0 0;
+  font-size: 0.875rem;
   color: var(--mute);
+}
+.v-headline {
+  margin: 0.75rem 0 0;
+  max-width: 42rem;
+}
+.v-table,
+.v-table tbody,
+.v-table tr,
+.v-table th,
+.v-table td {
+  display: block;
+  padding: 0;
+  text-align: left;
+}
+.v-table {
+  margin-top: 1rem;
+}
+.v-table thead {
+  display: none; /* 이 폭에서는 .v-key가 칸 이름을 대신한다 */
+}
+.v-table tbody tr + tr {
+  margin-top: 0.75rem;
+  padding-top: 0.75rem;
+  border-top: 1px dashed var(--rule);
+}
+.v-table tbody th {
+  margin-bottom: 0.15rem;
+  font-weight: 400;
+}
+.v-table td {
+  display: grid;
+  grid-template-columns: 3.5rem minmax(0, 1fr);
+  font-size: 0.9375rem;
+  line-height: 1.6;
+}
+.v-key {
+  font-weight: 400;
+  color: var(--mute);
+}
+.v-criterion {
+  color: var(--mute);
+}
+.v-result,
+.v-verdict {
+  font-weight: 600;
+}
+.v-verdict[data-met='yes'] > :last-child {
+  color: var(--cite); /* 기준을 만족한 판정만. 뜻은 글자로도 적혀 있다 */
+}
+@media (min-width: 48rem) {
+  .v-cols {
+    display: grid;
+    grid-template-columns: var(--v-cols);
+    padding-bottom: 0.5rem;
+    font-size: 0.875rem;
+    color: var(--mute);
+  }
+  .v-item {
+    padding-block: 1.1rem 1.1rem;
+  }
+  .v-title {
+    font-size: 1.25rem;
+  }
+  .v-meta {
+    margin-top: 0;
+  }
+  .v-table tr,
+  .v-table tbody tr + tr {
+    display: grid;
+    grid-template-columns: var(--v-cols);
+    margin: 0;
+    padding: 0;
+    border: 0;
+  }
+  .v-table {
+    margin-top: 0.6rem;
+  }
+  .v-table thead {
+    display: block;
+  }
+  .v-table tbody th,
+  .v-table tbody td {
+    display: block;
+    margin: 0;
+    padding: 0.25rem 1rem 0.25rem 0;
+    font-size: 1rem;
+    line-height: 1.75;
+  }
+  .v-table tbody td:last-child {
+    padding-right: 0;
+  }
+  .v-key {
+    display: none;
+  }
+}
+
+/* 지금 하는 일 · 최근 읽은 논문 */
+.now {
+  margin: 3.5rem 0 0;
+  padding-top: 1.5rem;
+  border-top: 1px solid var(--rule);
+}
+.now div + div {
+  margin-top: 0.75rem;
+}
+.now dt {
+  color: var(--mute);
+}
+.now dd {
+  margin: 0;
+}
+.now-sum {
+  color: var(--mute);
+}
+@media (max-width: 47.99rem) {
+  .now-sum {
+    display: block;
+  }
+}
+@media (min-width: 48rem) {
+  .now div {
+    display: grid;
+    grid-template-columns: 10.5rem minmax(0, 1fr);
+  }
+  .now div + div {
+    margin-top: 0.5rem;
+  }
+  .now-sum {
+    margin-left: 0.5rem;
+  }
 }
 .home-sec {
   margin-top: 3rem;
@@ -617,11 +775,15 @@ table.results {
   font-size: 0.875rem;
   color: var(--mute);
 }
+.cover-link {
+  position: relative; /* 안쪽 .sr 글의 기준점 */
+  display: block;
+  margin-top: 1.25rem;
+}
 .cover {
   display: block;
   max-width: 100%;
   height: auto;
-  margin-top: 1.25rem;
   border: 1px solid var(--rule);
   border-radius: 4px;
 }

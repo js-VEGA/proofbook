@@ -29,6 +29,10 @@ reproduce: |-
 compute: "위 명령은 저장된 실행 결과 800행에서 집계표와 그림을 다시 만든다. 학습은 트리가 로컬 CPU 약 4분, 신경망이 Colab T4 x1 약 4.4시간"
 stack: [Python, PyTorch, scikit-learn, pandas]
 papers: [grinsztajn-2022]
+featured: true
+checks:
+  - { claim: "회전 전에는 트리가 FT-Transformer보다 낫다", criterion: "데이터 5개 중 4개 이상", result: "1개, 평균 차이 -0.0024", verdict: "재현 못함", met: false }
+  - { claim: "무작위로 회전하면 트리가 더 많이 떨어진다", criterion: "데이터 5개 중 4개 이상", result: "4개, 하락 차이 +0.0240", verdict: "방향 재현", met: true }
 ---
 
 ## 계기

@@ -125,7 +125,15 @@ const missing = [
             </div>
           )
         }
-        {p.cover && <Image class="cover" src={p.cover} alt={`${p.title} 대표 그림`} widths={[480, 960]} sizes="(min-width: 56rem) 42rem, 100vw" />}
+        {
+          p.cover && (
+            // 누르면 원본 크기 그림이 열린다. p.cover.src : 빌드된 원본 파일의 주소
+            <a class="cover-link" href={p.cover.src}>
+              <Image class="cover" src={p.cover} alt={`${p.title} 대표 그림`} widths={[480, 960]} sizes="(min-width: 56rem) 42rem, 100vw" />
+              <span class="sr">원본 크기로 보기</span>
+            </a>
+          )
+        }
       </div>
     </section>
 
