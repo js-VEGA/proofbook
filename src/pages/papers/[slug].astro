@@ -35,7 +35,7 @@ const showArxiv = p.arxiv && !p.url.includes(p.arxiv); // 원문 링크가 이�
       <dl class="meta">
         {p.week && <div><dt>주차</dt><dd class="period">{p.week}</dd></div>}
         {p.area.length > 0 && <div><dt>분야</dt>{p.area.map((a) => <dd><span class="tag">{AREA[a]}</span></dd>)}</div>}
-        {p.reproduced && <div><dt>재현</dt><dd><span class="tag" data-reproduced>재현함</span></dd></div>}
+        {p.reproduced && <div><dt>재현</dt><dd><span class="tag" data-reproduced>재현 실험</span></dd></div>}
       </dl>
       <div class="main">
         <h1>{p.title}</h1>

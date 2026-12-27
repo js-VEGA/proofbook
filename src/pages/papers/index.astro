@@ -12,7 +12,7 @@ const areas = Object.entries(AREA).filter(([v]) => used.has(v));
 
 <Base title="논문" description="읽은 논문의 노트 목록. 주차 순이고 분야로 거를 수 있습니다.">
   <h1 class="page-title">논문</h1>
-  <p class="lede">읽은 논문의 노트를 주차 순으로 모았습니다. 직접 재현해 본 논문에는 "재현함"을 붙였습니다.</p>
+  <p class="lede">읽은 논문의 노트를 주차 순으로 모았습니다. 직접 재현 실험을 한 논문에는 "재현 실험"을 붙였습니다.</p>
 
   <!-- 필터는 JS가 켜졌을 때만 보인다. JS가 꺼지면 필터 없이 전체 목록만 나온다. -->
   <div class="filters" id="filters" hidden>
@@ -32,7 +32,7 @@ const areas = Object.entries(AREA).filter(([v]) => used.has(v));
         <li class="card" data-card data-area={p.area.join(' ')}>
           <p class="card-meta">
             <span class="period">{p.week ? `${p.week} · ${venueYear(p)}` : venueYear(p)}</span>
-            {p.reproduced && <span class="tag" data-reproduced>재현함</span>}
+            {p.reproduced && <span class="tag" data-reproduced>재현 실험</span>}
           </p>
           <h3 class="card-title"><a href={`/papers/${id}/`}>{p.title}</a></h3>
           <p class="card-meta">
